@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#6b3fa0">
+<title>소도몰 부산양정점 · 오늘의 입고·현장판매</title>
+<meta name="description" content="입고일 포함 영업일 3일 픽업 안내 &amp; 매장 선착순 현장판매 목록">
+<meta name="author" content="소도몰 부산양정점">
+<!-- 카카오톡·페이스북 등 링크 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="소도몰 부산양정점">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="소도몰 부산양정점 · 오늘의 입고·현장판매">
+<meta property="og:description" content="입고일 포함 영업일 3일 픽업 안내 &amp; 매장 선착순 현장판매 목록">
+<meta property="og:image" content="https://farmarine.github.io/sodomall-yangjeong/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="소도몰 부산양정점 오늘의 입고·현장판매">
+<meta property="og:url" content="https://farmarine.github.io/sodomall-yangjeong/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="소도몰 부산양정점 · 오늘의 입고·현장판매">
+<meta name="twitter:description" content="입고일 포함 영업일 3일 픽업 안내 &amp; 매장 선착순 현장판매 목록">
+<meta name="twitter:image" content="https://farmarine.github.io/sodomall-yangjeong/og-cover.jpg">
+<!-- 썸네일 2026-12-04 교체: 돈까스(등심/치즈)·삼일카레·버팔로(윙/봉)·갓마요·다진마늘·붓기차·떡볶이(로제/안맵)·김치지짐이·유가네볶음밥·김치어묵우동·부산물떡/꼬치어묵·고춧가루·왕만두(고기/김치)·왕만두 우유찐빵·똑딱이 손난로·듀플렉스 전기난로 = 공식 공구 카드 320x320 (2026-12-04 한란님 전달분 19개 파일 / 19장 카드) -->
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{
+    --bg:#f3f4f6; --card:#ffffff; --card2:#fafafb;
+    --ink:#1b1d21; --ink2:#4b5058; --muted:#8b919b;
+    --line:#e7e9ed; --brand:#6b3fa0; --brand-2:#4c2a78;
+    --brand-soft:#f3edfb; --accent:#ffd23f; --accent-soft:#fff7d6;
+    --hot:#e8590c; --hot-soft:#fff1e6; --hot-line:#f7c8a8;
+    --last:#d6336c; --last-soft:#fff0f5; --last-line:#f3b6c9; --brand-line:#ddcdf2;
+    --shadow:0 1px 2px rgba(16,18,22,.05),0 8px 24px -18px rgba(16,18,22,.35);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#111214; --card:#1b1d20; --card2:#202226;
+      --ink:#eceef1; --ink2:#c2c6cd; --muted:#8d939c;
+      --line:#2c2f34; --brand:#b297dd; --brand-2:#cbb6ee;
+      --brand-soft:#2a2236; --accent:#ffd23f; --accent-soft:#332c14;
+      --hot:#ff8f5a; --hot-soft:#33211a; --hot-line:#5c3521;
+      --last:#ff7ba6; --last-soft:#331c26; --last-line:#5a2a3a; --brand-line:#3d3348;
+      --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 26px -20px rgba(0,0,0,.9);
+    }
+  }
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased; font-size:15px; line-height:1.45;
+    padding-bottom:calc(28px + env(safe-area-inset-bottom));
+  }
+  .wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+
+  /* ---------- header ---------- */
+  header{padding:20px 0 12px}
+  .shop{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:var(--brand);letter-spacing:.02em}
+  .shop .dot{width:6px;height:6px;border-radius:50%;background:var(--brand)}
+  h1{margin:6px 0 8px;font-size:23px;line-height:1.25;letter-spacing:-.02em;font-weight:800}
+  h1 em{font-style:normal;color:var(--brand)}
+  .meta{display:flex;flex-wrap:wrap;gap:6px}
+  .pill{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;
+    background:var(--card);border:1px solid var(--line);font-size:12.5px;color:var(--ink2);font-weight:600}
+
+  /* ---------- tabs ---------- */
+  .tabs{position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 0 10px;
+    display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .tab{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink2);
+    border-radius:14px;padding:12px 8px;font-size:14px;font-weight:700;font-family:inherit;
+    display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;transition:.15s}
+  .tab .em{font-size:16px}
+  .tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff;
+    box-shadow:0 6px 18px -12px rgba(107,63,160,.9)}
+  .tab .cnt{font-weight:700;font-size:12px;padding:1px 6px;border-radius:999px;
+    background:rgba(0,0,0,.06);color:inherit;opacity:.8}
+  .tab[aria-selected="true"] .cnt{background:rgba(255,255,255,.22);opacity:1}
+
+  /* ---------- notice ---------- */
+  .notice{background:var(--brand-soft);border:1px solid var(--brand-line);
+    border-radius:14px;padding:12px 14px;font-size:13px;color:var(--ink2);line-height:1.55}
+  .notice b{color:var(--brand-2);font-weight:800}
+  @media (prefers-color-scheme: dark){ .notice b{color:var(--brand-2)} }
+  .notice .big{display:block;font-size:13.5px;font-weight:800;color:var(--ink);margin-bottom:2px}
+
+  /* ---------- pickup ---------- */
+  .sec{margin:20px 0 0}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;
+    flex-wrap:wrap;margin-bottom:9px}
+  .sec-title{display:flex;align-items:center;gap:7px;font-size:15.5px;font-weight:800;letter-spacing:-.01em}
+  .sec-period{font-size:12.5px;font-weight:700;color:var(--muted)}
+  .closing{color:var(--hot);background:var(--hot-soft);border:1px solid var(--hot-line);
+    padding:3px 9px;border-radius:999px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:8px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:10px 12px;
+    box-shadow:var(--shadow);display:flex;flex-direction:row;align-items:center;gap:10px;min-width:0}
+  .card .nm{font-size:14px;font-weight:600;line-height:1.35;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere}
+  .card .pr{font-size:13.5px;font-weight:800;color:var(--brand-2)}
+  .card .pr.none{color:var(--muted);font-weight:600;font-size:12.5px}
+  .card .rest{display:inline-flex;align-items:baseline;gap:5px;align-self:flex-start;margin-top:1px;
+    background:var(--brand-soft);border:1px solid var(--brand-line);color:var(--brand-2);
+    border-radius:7px;padding:2px 8px;font-size:12.5px;font-weight:800;line-height:1.4}
+  .card .rest .k{font-size:10.5px;font-weight:700;opacity:.85}
+  .card .rest b{font-size:13px;letter-spacing:-.01em}
+  .card .rest.last{background:var(--last-soft);border-color:var(--last-line);color:var(--last)}
+
+  .tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px;
+    background:var(--hot);color:#fff;margin-left:4px;vertical-align:1px}
+  .tag.gray{background:var(--line);color:var(--ink2)}
+
+  .card .foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:2px}
+
+  .card .th{flex:0 0 auto;width:60px;height:60px;border-radius:11px;object-fit:cover;
+    background:var(--card2);border:1px solid var(--line);display:block}
+  .card .th.ph{display:flex;align-items:center;justify-content:center;font-size:23px;opacity:.5}
+  .card .cb{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1 1 auto}
+  @media (min-width:720px){ .card .th{width:64px;height:64px} }
+  .ctag{font-size:10.5px;font-weight:800;letter-spacing:-.01em;padding:2px 6px;border-radius:5px;
+    white-space:nowrap;border:1px solid transparent;line-height:1.4}
+  .ctag.c1{background:#e8f1fb;color:#2b6cb0;border-color:#d3e3f7}
+  .ctag.c2{background:#fdf3e3;color:#a8611b;border-color:#f6e2c4}
+  .ctag.c3{background:#eaf6ea;color:#2f7d3a;border-color:#d5ecda}
+  .ctag.c4{background:#fdeef4;color:#b0326a;border-color:#f8d7e5}
+  .ctag.c5{background:#efeafb;color:#5b34a8;border-color:#e0d5f7}
+  @media (prefers-color-scheme: dark){
+    .ctag.c1{background:#16283d;color:#8dbcf0;border-color:#22374f}
+    .ctag.c2{background:#33260f;color:#e6b374;border-color:#4a3a1c}
+    .ctag.c3{background:#162b1a;color:#88cf9a;border-color:#233c28}
+    .ctag.c4{background:#331c26;color:#f08cb2;border-color:#4a2a38}
+    .ctag.c5{background:#241c38;color:#b9a2ee;border-color:#352a4d}
+  }
+
+  /* ---------- onsite ---------- */
+  .searchbar{position:relative;margin:12px 0 10px}
+  .searchbar input{width:100%;appearance:none;border:1px solid var(--line);background:var(--card);
+    border-radius:13px;padding:13px 14px 13px 40px;font-size:15px;font-family:inherit;color:var(--ink);
+    outline:none;transition:.15s}
+  .searchbar input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .searchbar .ico{position:absolute;left:13px;top:50%;transform:translateY(-50%);font-size:15px;opacity:.55}
+  .searchbar .clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:transparent;
+    color:var(--muted);font-size:18px;padding:6px;cursor:pointer;display:none}
+  .searchbar.has-value .clear{display:block}
+
+  .chips{display:flex;gap:7px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink2);
+    border-radius:999px;padding:9px 14px;font-size:13.5px;font-weight:700;font-family:inherit;cursor:pointer;
+    white-space:nowrap;transition:.15s}
+  .chip .n{opacity:.6;font-weight:700;margin-left:3px;font-size:12px}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip[aria-pressed="true"] .n{opacity:.85}
+
+  .count{font-size:12.5px;color:var(--muted);font-weight:600;margin:2px 0 12px}
+  .count b{color:var(--ink2)}
+
+  .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+  .rowcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;
+    display:flex;align-items:center;gap:10px;min-width:0}
+  .rowcard .main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .rowcard .nm{font-size:13.5px;font-weight:600;line-height:1.35;letter-spacing:-.01em;
+    word-break:keep-all;overflow-wrap:anywhere}
+  .rowcard .pr{font-size:12.5px;font-weight:700;color:var(--brand-2)}
+  .rowcard .pr.none{color:var(--muted);font-weight:600}
+  .qty{flex:0 0 auto;text-align:center;background:var(--card2);border:1px solid var(--line);
+    border-radius:10px;padding:5px 8px;min-width:52px}
+  .qty .k{display:block;font-size:10px;color:var(--muted);font-weight:700;line-height:1.2}
+  .qty .v{display:block;font-size:14px;font-weight:800;line-height:1.25;color:var(--ink)}
+  .qty.last{background:var(--last-soft);border-color:var(--last-line)}
+  .qty.last .v{color:var(--last)}
+
+  .cathead{display:flex;align-items:center;gap:8px;margin:22px 0 9px;font-size:14.5px;font-weight:800}
+  .cathead .line{flex:1;height:1px;background:var(--line)}
+  .cathead .num{font-size:12px;font-weight:700;color:var(--muted)}
+
+  .empty{padding:44px 12px;text-align:center;color:var(--muted);font-size:14px;line-height:1.7}
+  .empty .big{font-size:30px;display:block;margin-bottom:8px}
+
+  footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);
+    font-size:11.5px;color:var(--muted);line-height:1.7}
+  footer b{color:var(--ink2)}
+  .hidden{display:none !important}
+
+  @media (min-width:720px){
+    h1{font-size:27px}
+    header{padding:28px 0 14px}
+    .tabs{gap:10px}
+    .tab{padding:14px;font-size:15px}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:10px}
+    .list{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="shop"><span class="dot"></span>소도몰 부산양정점</div>
+    <h1><em>입고</em> · <em>현장판매</em></h1>
+    <div class="meta">
+      <span class="pill">📅 2026년 12월 4일 (금) 기준</span>
+      <span class="pill">🏪 매장 방문 픽업</span>
+    </div>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="상품 구분">
+    <button class="tab" id="tab-pickup" role="tab" aria-selected="true" aria-controls="panel-pickup">
+      <span class="em">📦</span>입고 · 픽업 상품 <span class="cnt">43</span>
+    </button>
+    <button class="tab" id="tab-onsite" role="tab" aria-selected="false" aria-controls="panel-onsite">
+      <span class="em">🛒</span>현장판매 <span class="cnt">221</span>
+    </button>
+  </div>
+
+  <!-- ============ 입고 · 픽업 ============ -->
+  <section id="panel-pickup" role="tabpanel" aria-labelledby="tab-pickup">
+    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 영업일 3일간 매장 픽업 가능</b></div>
+    <div class="sec"><div class="sec-head"><div class="sec-title">12/4 (금) 오늘 입고<span class="tag gray">20</span></div><span class="sec-period">픽업 12/4(금) ~ 12/7(월)</span></div><div class="grid"><div class="card"><img class="th" src="thumbs/minced-garlic.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">당일픽업 국내산 다진마늘<span class="tag">당일 수령</span></span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">7,500원</span></span></div></div><div class="card"><img class="th" src="thumbs/kimchi-udon.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">영자 얼큰 김치어묵우동</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">5,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/yugane-bokkeumbap.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">유가네 닭갈비 볶음밥</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">2,500원</span></span></div></div><div class="card"><img class="th" src="thumbs/samwon-tteokgalbi.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">삼원가든 두툼떡갈비 1팩</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">2,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/gatmayo.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">갓셰프 갓마요</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">3,490원</span></span></div></div><div class="card"><img class="th" src="thumbs/buffalo-wing.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">갓셰프 버팔로윙 1팩</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">7,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/buffalo-drum.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">갓셰프 버팔로봉 1팩</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">7,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/memil-kimchi-jijimi.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">귀빈정 메밀 김치지짐이 1팩</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">3,990원</span></span></div></div><div class="card"><img class="th" src="thumbs/tteokbokki-rose.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">로제프레소 떡볶이 1팩</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">1,990원</span></span></div></div><div class="card"><img class="th" src="thumbs/tteokbokki-anmaep.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">안맵다카노 떡볶이 1팩</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">1,990원</span></span></div></div><div class="card"><img class="th" src="thumbs/bungeoppang.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">국가대표 붕어빵 슈크림 1봉</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">5,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/bungeoppang.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">국가대표 붕어빵 팥 1봉</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">5,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/samil-curry.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">양파듬뿍 삼일카레 1팩</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">3,290원</span></span></div></div><div class="card"><img class="th" src="thumbs/sleep-socks.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">온열착 수면양말 1팩</span><span class="foot"><span class="ctag c2">상온·생활</span><span class="pr">4,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/touch-gloves.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">방수형 터치 스마트장갑 1세트 블랙 XL</span><span class="foot"><span class="ctag c2">상온·생활</span><span class="pr">3,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/warm-facecover.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">릴렉시즘 웜페이스커버 L블랙 1개</span><span class="foot"><span class="ctag c2">상온·생활</span><span class="pr">4,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/warm-facecover.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">릴렉시즘 웜페이스커버 M블랙 1개</span><span class="foot"><span class="ctag c2">상온·생활</span><span class="pr">4,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/truffle-jamon.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">라라스윗 블랙트러플 하몽칩 1봉</span><span class="foot"><span class="ctag c3">상온·식품</span><span class="pr">1,700원</span></span></div></div><div class="card"><img class="th" src="thumbs/rabiel-ampoule.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">라비엘 아세로라 기미앰플 1개</span><span class="foot"><span class="ctag c4">미용·화장품</span><span class="pr">8,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/tinaneun-tea.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">티나는 붓기차 1곽</span><span class="foot"><span class="ctag c5">건강기능</span><span class="pr">4,900원</span></span></div></div></div></div>
+    <div class="sec"><div class="sec-head"><div class="sec-title">12/3 (목) 입고<span class="tag gray">11</span></div><span class="sec-period">픽업 12/3(목) ~ 12/5(토)</span></div><div class="grid"><div class="card"><img class="th" src="thumbs/veggie-jjinppang.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">야채모양친구들 찐빵</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">4,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/kalguksu.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">바지락칼국수 1세트</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">5,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/leemanwol-hotdog.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">리만월 감자 쏙 핫도그</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">4,890원</span></span></div></div><div class="card"><img class="th" src="thumbs/galbi-tteokgalbi.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">갈비살 떡갈비 청양</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">4,990원</span></span></div></div><div class="card"><img class="th" src="thumbs/galbi-tteokgalbi.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">갈비살 떡갈비 오리지널</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">4,990원</span></span></div></div><div class="card"><img class="th" src="thumbs/mallang-odari.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">말랑오다리</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">3,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/sliced-squid.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">슬라이스 오징어</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">2,990원</span></span></div></div><div class="card"><img class="th" src="thumbs/low-sugar-popcorn.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">저당 딥치즈갈릭 팝콘</span><span class="foot"><span class="ctag c3">상온·식품</span><span class="pr">990원</span></span></div></div><div class="card"><img class="th" src="thumbs/low-sugar-popcorn.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">저당 스노우콘 황치즈맛</span><span class="foot"><span class="ctag c3">상온·식품</span><span class="pr">990원</span></span></div></div><div class="card"><img class="th" src="thumbs/pastel-yadom.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">파스텔 야돔 오리지널</span><span class="foot"><span class="ctag c4">미용·화장품</span><span class="pr">1,990원</span></span></div></div><div class="card"><img class="th" src="thumbs/phosphatidylserine.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">브레인 포스파티딜세린 300 1곽</span><span class="foot"><span class="ctag c5">건강기능</span><span class="pr">5,900원</span></span></div></div></div></div>
+    <div class="sec"><div class="sec-head"><div class="sec-title">12/2 (수) 입고<span class="tag gray">12</span></div><span class="sec-period closing">픽업 12/2(수) ~ 12/4(금) · 오늘 마감!</span></div><div class="grid"><div class="card"><img class="th" src="thumbs/wangmandu.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">전설의 왕만두 고기 / 김치</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">7,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/wangmandu-milk-bun.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">전설의 왕만두 우유찐빵</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">7,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/busan-mulddeok.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">영자어묵 부산물떡과 꼬치어묵</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">5,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/donkatsu-cheese.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">치즈돈까스 1팩</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">2,500원</span></span></div></div><div class="card"><img class="th" src="thumbs/donkatsu-loin.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">등심돈까스 1팩</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">2,200원</span></span></div></div><div class="card"><img class="th" src="thumbs/peanut-bbang.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">서문시장 수제 땅콩빵</span><span class="foot"><span class="ctag c1">냉장냉동</span><span class="pr">4,890원</span></span></div></div><div class="card"><img class="th" src="thumbs/ddokddak-handwarmer.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">똑딱이 손난로 이벤트 (0원)</span><span class="foot"><span class="ctag c2">상온·생활</span></span></div></div><div class="card"><img class="th" src="thumbs/duplex-heater.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">듀플렉스 미니 전기난로</span><span class="foot"><span class="ctag c2">상온·생활</span><span class="pr">12,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/turbul-stain-remover.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">터블 얼룩제거제 산화용 / 음식물용</span><span class="foot"><span class="ctag c2">상온·생활</span><span class="pr">3,500원</span></span></div></div><div class="card"><img class="th" src="thumbs/turbul-bath-cleaner.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">터블 파워클린 욕실클리너</span><span class="foot"><span class="ctag c2">상온·생활</span><span class="pr">3,500원</span></span></div></div><div class="card"><img class="th" src="thumbs/red-pepper-powder.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">국내산 100% 고춧가루</span><span class="foot"><span class="ctag c3">상온·식품</span><span class="pr">19,900원</span></span></div></div><div class="card"><img class="th" src="thumbs/aloe-mune.jpg" alt="" width="60" height="60" loading="lazy" decoding="async"><div class="cb"><span class="nm">천호엔케어 면역엔 알로에뮨</span><span class="foot"><span class="ctag c5">건강기능</span><span class="pr">7,900원</span></span></div></div></div></div>
+  </section>
+
+  <!-- ============ 현장판매 ============ -->
+  <section id="panel-onsite" role="tabpanel" aria-labelledby="tab-onsite" class="hidden">
+    <div class="notice">
+      <span class="big">오픈채팅으로 "예약불가" · 매장 방문 선착순 구매</span>
+      아래 수량은 매장에 남아 있는 수량이며, 먼저 오시는 분께 판매됩니다.
+    </div>
+
+    <div class="searchbar" id="searchbar">
+      <span class="ico">🔍</span>
+      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="상품명으로 찾기 (예: 만두, 크림)">
+      <button class="clear" id="clear" type="button" aria-label="검색어 지우기">✕</button>
+    </div>
+
+    <div class="chips" id="chips" role="group" aria-label="카테고리"></div>
+    <div class="count" id="count"></div>
+    <div id="onsite-body"></div>
+  </section>
+
+  <footer>
+    표시된 수량은 <b>마지막 정리 시점</b> 기준이며, 선착순 판매로 실제 매장 상황과 다를 수 있습니다.<br>
+    현장판매 수량 기준: 12/3(목) 마감 재고 + 12/4(금) 입고 잔여 수량 · 입고 상품 남은 수량 기준: 2026년 12월 4일 (금) 재고시트</footer>
+</div>
+
+<script>
+const DATA = {"pickup":{"d0":[{"name":"당일픽업 국내산 다진마늘","price":7500,"same":false,"cat":"냉장냉동"},{"name":"영자 얼큰 김치어묵우동","price":5900,"qty":29,"same":false},{"name":"유가네 닭갈비 볶음밥","price":2500,"qty":29,"same":false},{"name":"삼원가든 두툼떡갈비 1팩","price":2900,"same":false},{"name":"갓셰프 갓마요","price":3490,"qty":8,"same":false},{"name":"갓셰프 버팔로윙 1팩","price":7900,"qty":7,"same":false},{"name":"갓셰프 버팔로봉 1팩","price":7900,"qty":6,"same":false},{"name":"귀빈정 메밀 김치지짐이 1팩","price":3990,"qty":9,"same":false},{"name":"로제프레소 떡볶이 1팩","price":1990,"same":false},{"name":"안맵다카노 떡볶이 1팩","price":1990,"qty":6,"same":false},{"name":"국가대표 붕어빵 슈크림 1봉","price":5900,"same":false},{"name":"국가대표 붕어빵 팥 1봉","price":5900,"qty":4,"same":false},{"name":"양파듬뿍 삼일카레 1팩","price":3290,"qty":9,"same":false,"cat":"냉장냉동"},{"name":"온열착 수면양말 1팩","price":4900,"qty":3,"same":false},{"name":"방수형 터치 스마트장갑 1세트 블랙 XL","price":3900,"same":false},{"name":"릴렉시즘 웜페이스커버 L블랙 1개","price":4900,"qty":1,"same":false},{"name":"릴렉시즘 웜페이스커버 M블랙 1개","price":4900,"qty":1,"same":false},{"name":"라라스윗 블랙트러플 하몽칩 1봉","price":1700,"qty":31,"same":false},{"name":"라비엘 아세로라 기미앰플 1개","price":8900,"same":false},{"name":"티나는 붓기차 1곽","price":4900,"qty":66,"same":false}],"d1":[{"name":"야채모양친구들 찐빵","price":4900,"same":false},{"name":"바지락칼국수 1세트","price":5900,"same":false},{"name":"리만월 감자 쏙 핫도그","price":4890,"same":false},{"name":"갈비살 떡갈비 청양","price":4990,"same":false},{"name":"갈비살 떡갈비 오리지널","price":4990,"same":false},{"name":"말랑오다리","price":3900,"same":false},{"name":"슬라이스 오징어","price":2990,"same":false},{"name":"저당 딥치즈갈릭 팝콘","price":990,"same":false},{"name":"저당 스노우콘 황치즈맛","price":990,"same":false},{"name":"파스텔 야돔 오리지널","price":1990,"same":false},{"name":"브레인 포스파티딜세린 300 1곽","price":5900,"same":false}],"d2":[{"name":"똑딱이 손난로 이벤트 (0원)","price":0,"same":false},{"name":"국내산 100% 고춧가루","price":19900,"same":false},{"name":"전설의 왕만두 고기 / 김치","price":7900,"same":false},{"name":"전설의 왕만두 우유찐빵","price":7900,"same":false},{"name":"영자어묵 부산물떡과 꼬치어묵","price":5900,"same":false},{"name":"치즈돈까스 1팩","price":2500,"same":false},{"name":"등심돈까스 1팩","price":2200,"same":false},{"name":"서문시장 수제 땅콩빵","price":4890,"same":false},{"name":"천호엔케어 면역엔 알로에뮨","price":7900,"same":false},{"name":"듀플렉스 미니 전기난로","price":12900,"same":false},{"name":"터블 얼룩제거제 산화용 / 음식물용","price":3500,"same":false},{"name":"터블 파워클린 욕실클리너","price":3500,"same":false}]},"onsite":[{"name":"전설의 왕만두 고기 / 김치","price":7900,"qty":18.0,"cat":"냉장냉동"},{"name":"치즈돈까스 1팩","price":2500,"qty":18.0,"cat":"냉장냉동"},{"name":"리만월 감자 쏙 핫도그 1세트 (390g)","price":4890,"qty":13.0,"cat":"냉장냉동"},{"name":"빕스 멕시코식 라이스","price":2990,"qty":12.0,"cat":"냉장냉동"},{"name":"등심돈까스 1팩","price":2200,"qty":12.0,"cat":"냉장냉동"},{"name":"갈비살 떡갈비 오리지널 1팩 (400g)","price":4990,"qty":11.0,"cat":"냉장냉동"},{"name":"추억의 말랑말랑 쌀떡꼬치","price":5500,"qty":10.0,"cat":"냉장냉동"},{"name":"고기가득 아롱사태 진곰탕","price":8900,"qty":10.0,"cat":"냉장냉동"},{"name":"듀록 벽돌 삼겹살 1팩","price":4990,"qty":9.0,"cat":"냉장냉동"},{"name":"연안식당 낙대새","price":7900,"qty":9.0,"cat":"냉장냉동"},{"name":"귀빈정 메밀 김치지짐이 1팩","price":3990,"qty":9.0,"cat":"냉장냉동"},{"name":"양파듬뿍 삼일카레 1팩","price":3290,"qty":9.0,"cat":"냉장냉동"},{"name":"과메기 단품","price":9500,"qty":8.0,"cat":"냉장냉동"},{"name":"1등급 생오리로스","price":1990,"qty":8.0,"cat":"냉장냉동"},{"name":"구룡포 반건조 오징어","price":8990,"qty":8.0,"cat":"냉장냉동"},{"name":"갓셰프 갓마요","price":3490,"qty":8.0,"cat":"냉장냉동"},{"name":"여수 순살 갈치 1세트","price":9960,"qty":7.0,"cat":"냉장냉동"},{"name":"갓셰프 버팔로윙 450g","price":7900,"qty":7.0,"cat":"냉장냉동"},{"name":"한국민속촌 닭도리탕","price":2990,"qty":6.0,"cat":"냉장냉동"},{"name":"갓셰프 버팔로봉 1팩","price":7900,"qty":6.0,"cat":"냉장냉동"},{"name":"안맵다카노 떡볶이 1팩","price":1990,"qty":6.0,"cat":"냉장냉동"},{"name":"청룡 수라 찜닭","price":2990,"qty":5.0,"cat":"냉장냉동"},{"name":"경상도식 오리탕","price":9900,"qty":5.0,"cat":"냉장냉동"},{"name":"취영루 차돌김치볶음밥","price":2790,"qty":5.0,"cat":"냉장냉동"},{"name":"한돈 뽈항정살 1팩","price":7490,"qty":5.0,"cat":"냉장냉동"},{"name":"한입 절단 문어","price":5900,"qty":5.0,"cat":"냉장냉동"},{"name":"돌돌말이 무연골 대패삼겹살","price":9990,"qty":5.0,"cat":"냉장냉동"},{"name":"슬라이스 오징어 45g","price":2990,"qty":5.0,"cat":"냉장냉동"},{"name":"한돈 스테이크","price":5900,"qty":4.0,"cat":"냉장냉동"},{"name":"수제 청양 맵짤짤","price":3900,"qty":4.0,"cat":"냉장냉동"},{"name":"전설의 왕만두 우유찐빵","price":7900,"qty":4.0,"cat":"냉장냉동"},{"name":"말랑오다리 80g","price":3900,"qty":4.0,"cat":"냉장냉동"},{"name":"국가대표 붕어빵 팥 1봉","price":5900,"qty":4.0,"cat":"냉장냉동"},{"name":"한국민속촌 바다장어","price":5990,"qty":3.0,"cat":"냉장냉동"},{"name":"반반 메밀 전병 1팩","price":6990,"qty":3.0,"cat":"냉장냉동"},{"name":"바다향 가득 문어솥밥","price":8490,"qty":3.0,"cat":"냉장냉동"},{"name":"한돌 돈차돌","price":11900,"qty":3.0,"cat":"냉장냉동"},{"name":"핫이슈 기름떡볶이","price":5500,"qty":3.0,"cat":"냉장냉동"},{"name":"참앤참 햄야채볶음밥","price":2790,"qty":3.0,"cat":"냉장냉동"},{"name":"바질크림 떡볶이","price":6990,"qty":3.0,"cat":"냉장냉동"},{"name":"속초 중앙닭강정 오리지널","price":7500,"qty":3.0,"cat":"냉장냉동"},{"name":"갈비살 떡갈비 청양 1팩 (400g)","price":4990,"qty":3.0,"cat":"냉장냉동"},{"name":"차이797 샤오롱바오","price":4990,"qty":2.0,"cat":"냉장냉동"},{"name":"국내산 매콤오돌뼈","price":4590,"qty":2.0,"cat":"냉장냉동"},{"name":"서울마님 떡마리 불닭","price":7490,"qty":2.0,"cat":"냉장냉동"},{"name":"머그바 해물오뎅탕","price":4990,"qty":2.0,"cat":"냉장냉동"},{"name":"탕수육에 진심","price":6900,"qty":2.0,"cat":"냉장냉동"},{"name":"양념 오징어링 1팩","price":5900,"qty":2.0,"cat":"냉장냉동"},{"name":"포슈아 쌀국수 담백","price":9900,"qty":2.0,"cat":"냉장냉동"},{"name":"핫이슈 유니짜장","price":4500,"qty":2.0,"cat":"냉장냉동"},{"name":"섬진강 다슬기국 1팩","price":3900,"qty":2.0,"cat":"냉장냉동"},{"name":"모짜렐라 슈레드 피자치즈","price":4500,"qty":2.0,"cat":"냉장냉동"},{"name":"빕스 바비큐포크 디트로이트 피자","price":4290,"qty":2.0,"cat":"냉장냉동"},{"name":"정옥 꼬막 비빔장","price":3990,"qty":1.0,"cat":"냉장냉동"},{"name":"백발명가 황태해장국","price":6990,"qty":1.0,"cat":"냉장냉동"},{"name":"하남맛집 통돼지삼겹김치찜","price":5900,"qty":1.0,"cat":"냉장냉동"},{"name":"빕스 볼로네제 파스타","price":6900,"qty":1.0,"cat":"냉장냉동"},{"name":"포켓타올","price":3490,"qty":11.0,"cat":"상온·생활"},{"name":"대나무행주 1세트 10장","price":7900,"qty":10.0,"cat":"상온·생활"},{"name":"레이어드 티 M 화이트","price":3900,"qty":10.0,"cat":"상온·생활"},{"name":"청소연구소 식기세척기세제","price":4500,"qty":10.0,"cat":"상온·생활"},{"name":"압축팩 대형","price":2500,"qty":9.0,"cat":"상온·생활"},{"name":"무로 얼룩제거제","price":6990,"qty":8.0,"cat":"상온·생활"},{"name":"바디워시","price":6900,"qty":8.0,"cat":"상온·생활"},{"name":"무로 세탁조클리너","price":4900,"qty":7.0,"cat":"상온·생활"},{"name":"레이어드 티 S 화이트","price":3900,"qty":7.0,"cat":"상온·생활"},{"name":"실내탈취제 선샤인플로럴n지니아","price":7590,"qty":6.0,"cat":"상온·생활"},{"name":"브리오덴트 아로마 민트 치약","price":1990,"qty":6.0,"cat":"상온·생활"},{"name":"압축팩 특대형","price":2800,"qty":6.0,"cat":"상온·생활"},{"name":"소녀패드","price":9900,"qty":6.0,"cat":"상온·생활"},{"name":"아이스 데오시트 15매입","price":1390,"qty":5.0,"cat":"상온·생활"},{"name":"블리스텍스 립릴리프 크림","price":2690,"qty":5.0,"cat":"상온·생활"},{"name":"템포러리 퍼퓸비누 포르투갈","price":5500,"qty":5.0,"cat":"상온·생활"},{"name":"KAP 캡슐 세제 1개","price":7900,"qty":5.0,"cat":"상온·생활"},{"name":"레이어드 티 L 그레이","price":3900,"qty":5.0,"cat":"상온·생활"},{"name":"레이놀즈 슬라이드 컷팅랩","price":5500,"qty":4.0,"cat":"상온·생활"},{"name":"터블 파워클린 욕실클리너","price":3500,"qty":4.0,"cat":"상온·생활"},{"name":"우산물받이 4개입","price":1990,"qty":4.0,"cat":"상온·생활"},{"name":"쉴드엑스 나노 멀티코팅제","price":6900,"qty":3.0,"cat":"상온·생활"},{"name":"무로 배수구 소화제 1곽 4개","price":3990,"qty":3.0,"cat":"상온·생활"},{"name":"뜯어쓰는 극세사 롤 행주타월","price":5500,"qty":3.0,"cat":"상온·생활"},{"name":"블리스텍스 메덱스","price":2990,"qty":3.0,"cat":"상온·생활"},{"name":"글리소메드 핸드크림 무향","price":3990,"qty":3.0,"cat":"상온·생활"},{"name":"유기농 생리대 1팩 중형","price":6590,"qty":3.0,"cat":"상온·생활"},{"name":"레이놀즈 지퍼백 1팩 소형 60매","price":3900,"qty":3.0,"cat":"상온·생활"},{"name":"레이어드 티 XL 그레이","price":3900,"qty":3.0,"cat":"상온·생활"},{"name":"터블 얼룩제거제 산화용 / 음식물용","price":3500,"qty":3.0,"cat":"상온·생활"},{"name":"온열착 수면양말 1팩","price":4900,"qty":3.0,"cat":"상온·생활"},{"name":"여행파우치 블랙","price":2900,"qty":2.0,"cat":"상온·생활"},{"name":"냉감이불 슈퍼싱글","price":19900,"qty":2.0,"cat":"상온·생활"},{"name":"디펜드 향균 살균제","price":7900,"qty":2.0,"cat":"상온·생활"},{"name":"강력한 찌든때 클리너 500ml","price":3990,"qty":2.0,"cat":"상온·생활"},{"name":"실내탈취제 미드나잇베리n베이","price":7590,"qty":2.0,"cat":"상온·생활"},{"name":"에스피스킨 퍼퓸 샴푸","price":5900,"qty":2.0,"cat":"상온·생활"},{"name":"오필리아 이염방지시트 1세트","price":3500,"qty":2.0,"cat":"상온·생활"},{"name":"맨투맨 남 블랙","price":9900,"qty":2.0,"cat":"상온·생활"},{"name":"맨투맨 남 그레이","price":9900,"qty":2.0,"cat":"상온·생활"},{"name":"더 편한 무릎베개 1개","price":5900,"qty":2.0,"cat":"상온·생활"},{"name":"보온팩 그레이 1개","price":3900,"qty":2.0,"cat":"상온·생활"},{"name":"청소연구소 주방세제","price":3900,"qty":2.0,"cat":"상온·생활"},{"name":"온열깔창 여성용","price":3900,"qty":1.0,"cat":"상온·생활"},{"name":"온열깔창 남성용","price":3900,"qty":1.0,"cat":"상온·생활"},{"name":"스마트폰 터치 니트장갑 블랙","price":3900,"qty":1.0,"cat":"상온·생활"},{"name":"엣지나인 텀블러 세정제","price":6900,"qty":1.0,"cat":"상온·생활"},{"name":"자동차 핸들커버 1개 색상랜덤","price":1000,"qty":1.0,"cat":"상온·생활"},{"name":"포근한 시트방석 1인용 브라운","price":2900,"qty":1.0,"cat":"상온·생활"},{"name":"즐거운동행 하루콩물","price":1890,"qty":1.0,"cat":"상온·생활"},{"name":"순수한면 슬림 롱라이너 1팩","price":3190,"qty":1.0,"cat":"상온·생활"},{"name":"나무 건조기 양모볼 1세트","price":8990,"qty":1.0,"cat":"상온·생활"},{"name":"순수한면 생리대 중형","price":5980,"qty":1.0,"cat":"상온·생활"},{"name":"코콜이 방지 스프레이","price":16900,"qty":1.0,"cat":"상온·생활"},{"name":"앗뜨곰 국내생산 핫팩 1세트","price":9900,"qty":1.0,"cat":"상온·생활"},{"name":"메리쏘드 브러쉬 세척패드","price":1000,"qty":1.0,"cat":"상온·생활"},{"name":"웻브러쉬 디탱글러","price":8900,"qty":1.0,"cat":"상온·생활"},{"name":"터블 비건포밍 리필팩 1L","price":4990,"qty":1.0,"cat":"상온·생활"},{"name":"유닉스 접이식 드라이기","price":16900,"qty":1.0,"cat":"상온·생활"},{"name":"아껴쓰는 키친타월 1팩","price":5490,"qty":1.0,"cat":"상온·생활"},{"name":"마그네틱 고속충전 케이블","price":2990,"qty":1.0,"cat":"상온·생활"},{"name":"쿨해보게 맨즈나시","price":5900,"qty":1.0,"cat":"상온·생활"},{"name":"멀티해머","price":5900,"qty":1.0,"cat":"상온·생활"},{"name":"캐리어걸이 보조백","price":3900,"qty":1.0,"cat":"상온·생활"},{"name":"청소연구소 곰팡이제거제","price":5900,"qty":1.0,"cat":"상온·생활"},{"name":"다목적세정제","price":6900,"qty":1.0,"cat":"상온·생활"},{"name":"릴렉시즘 웜페이스커버 L블랙 1개","price":4900,"qty":1.0,"cat":"상온·생활"},{"name":"릴렉시즘 웜페이스커버 M블랙 1개","price":4900,"qty":1.0,"cat":"상온·생활"},{"name":"무설탕 도라지캔디 롤리봉스","price":1890,"qty":16.0,"cat":"상온·식품"},{"name":"꼬소명가 들기름 1병","price":7900,"qty":15.0,"cat":"상온·식품"},{"name":"웰크리 전복간장 1개","price":1900,"qty":15.0,"cat":"상온·식품"},{"name":"라라스윗 저당 딥치즈갈릭팝콘","price":990,"qty":15.0,"cat":"상온·식품"},{"name":"라라스윗 저당 스노우콘 황치즈맛","price":990,"qty":15.0,"cat":"상온·식품"},{"name":"굴소스","price":1900,"qty":14.0,"cat":"상온·식품"},{"name":"올리오로도 아마씨유","price":4980,"qty":12.0,"cat":"상온·식품"},{"name":"국내산 100% 해풍맞은 고춧가루","price":19900,"qty":10.0,"cat":"상온·식품"},{"name":"전기구이 맥반석 오징어","price":3990,"qty":8.0,"cat":"상온·식품"},{"name":"생강청","price":9500,"qty":7.0,"cat":"상온·식품"},{"name":"불땅콩 김스낵","price":5490,"qty":7.0,"cat":"상온·식품"},{"name":"유자청","price":9500,"qty":6.0,"cat":"상온·식품"},{"name":"감귤 한라봉 주스 1병","price":2490,"qty":6.0,"cat":"상온·식품"},{"name":"헬로우 마카다미아 시나몬향","price":6900,"qty":5.0,"cat":"상온·식품"},{"name":"언스위트 오트24입","price":12900,"qty":5.0,"cat":"상온·식품"},{"name":"홍게간장","price":1900,"qty":4.0,"cat":"상온·식품"},{"name":"이봉원 육수한알 사골맛","price":5990,"qty":4.0,"cat":"상온·식품"},{"name":"잘식비 호랑이표 소스","price":2190,"qty":4.0,"cat":"상온·식품"},{"name":"김","price":7490,"qty":4.0,"cat":"상온·식품"},{"name":"동결건조 곤드레나물 1세트 4봉","price":8990,"qty":3.0,"cat":"상온·식품"},{"name":"인생꽃징어","price":3990,"qty":3.0,"cat":"상온·식품"},{"name":"히말라야 핑크솔트 1세트 2팩","price":4990,"qty":2.0,"cat":"상온·식품"},{"name":"오르조 유기농 보리차","price":6990,"qty":2.0,"cat":"상온·식품"},{"name":"고래들 전통된장 1개","price":10900,"qty":2.0,"cat":"상온·식품"},{"name":"바로먹는 곤약 냉모밀","price":2990,"qty":2.0,"cat":"상온·식품"},{"name":"폴파 파인 토마토소스","price":2990,"qty":2.0,"cat":"상온·식품"},{"name":"햇반 루피니빈 잡곡밥","price":3990,"qty":2.0,"cat":"상온·식품"},{"name":"해천 시그니처 굴소스 1병","price":2190,"qty":2.0,"cat":"상온·식품"},{"name":"딜리노쉬 석류초모식초","price":1990,"qty":2.0,"cat":"상온·식품"},{"name":"장족깡 1팩","price":3200,"qty":2.0,"cat":"상온·식품"},{"name":"김서방 바다다 명란김","price":7900,"qty":2.0,"cat":"상온·식품"},{"name":"누룽지팝","price":3990,"qty":2.0,"cat":"상온·식품"},{"name":"말차스프레드","price":5990,"qty":1.0,"cat":"상온·식품"},{"name":"호이안사테 소스","price":1990,"qty":1.0,"cat":"상온·식품"},{"name":"맛이 진한 진간장","price":1490,"qty":1.0,"cat":"상온·식품"},{"name":"엔칸토 보리차 진액 1병","price":8500,"qty":1.0,"cat":"상온·식품"},{"name":"디벨라 파지올리니 파스타면","price":3200,"qty":1.0,"cat":"상온·식품"},{"name":"폴메디슨 탄력 달팽이크림","price":3900,"qty":18.0,"cat":"미용·화장품"},{"name":"대나무 숯 기름종이 1개 80매","price":2990,"qty":9.0,"cat":"미용·화장품"},{"name":"스트라이덱스 클렌징폼","price":4900,"qty":9.0,"cat":"미용·화장품"},{"name":"템포러리 마스크팩 1세트 20매","price":5900,"qty":8.0,"cat":"미용·화장품"},{"name":"더편한 돋보기 피지흡입기","price":7900,"qty":7.0,"cat":"미용·화장품"},{"name":"포어 케어 크림 1세트 5개","price":9900,"qty":6.0,"cat":"미용·화장품"},{"name":"메리쏘드 릴엣지 립크레용 누베리","price":3900,"qty":6.0,"cat":"미용·화장품"},{"name":"마룬브라운 펜슬라이너","price":2900,"qty":5.0,"cat":"미용·화장품"},{"name":"하우고 UV 선 컨트롤 패치","price":6900,"qty":4.0,"cat":"미용·화장품"},{"name":"에스피스킨 모이스처 립밤 1개","price":2500,"qty":4.0,"cat":"미용·화장품"},{"name":"블링츄밤 핑크무브","price":3900,"qty":3.0,"cat":"미용·화장품"},{"name":"멜팅 틴트 리무버","price":2900,"qty":3.0,"cat":"미용·화장품"},{"name":"포포크림비타민/오리지널","price":4990,"qty":3.0,"cat":"미용·화장품"},{"name":"아유아유 예쁘네일","price":2900,"qty":3.0,"cat":"미용·화장품"},{"name":"리얼 프레쉬 폼클렌징","price":1990,"qty":3.0,"cat":"미용·화장품"},{"name":"폴메디슨 노세범 케어 크림 1세트 5개","price":9900,"qty":3.0,"cat":"미용·화장품"},{"name":"피넛브라운 펜슬라이너","price":2900,"qty":3.0,"cat":"미용·화장품"},{"name":"라비엘 아세로라 기미크림","price":7900,"qty":3.0,"cat":"미용·화장품"},{"name":"쿨티아 화이트닝 겔","price":3990,"qty":3.0,"cat":"미용·화장품"},{"name":"메리쏘드 릴엣지 립크레용 모브로지","price":3900,"qty":2.0,"cat":"미용·화장품"},{"name":"허니 스팟패치 68매입","price":2990,"qty":2.0,"cat":"미용·화장품"},{"name":"어성초 스팟리무버","price":1990,"qty":2.0,"cat":"미용·화장품"},{"name":"한스킨 파운데이션 크림베이지","price":6900,"qty":2.0,"cat":"미용·화장품"},{"name":"폴메디슨 AI 시카진정크림","price":2900,"qty":2.0,"cat":"미용·화장품"},{"name":"깔끔이 눈썹정리칼","price":2900,"qty":2.0,"cat":"미용·화장품"},{"name":"뉴라덤 MD 크림","price":11500,"qty":2.0,"cat":"미용·화장품"},{"name":"에스피스킨 멀티 캡슐크림","price":7900,"qty":2.0,"cat":"미용·화장품"},{"name":"란센 무선 전동식 발각질제거기 1개","price":7500,"qty":2.0,"cat":"미용·화장품"},{"name":"블리코 폼 클렌저 1세트","price":4900,"qty":1.0,"cat":"미용·화장품"},{"name":"더블 컨투어스틱 토피브라운","price":3900,"qty":1.0,"cat":"미용·화장품"},{"name":"더블 컨투어스틱 애쉬그레이","price":3900,"qty":1.0,"cat":"미용·화장품"},{"name":"브러쉬 자동 세척기","price":4900,"qty":1.0,"cat":"미용·화장품"},{"name":"라비엘 아세로라 기미앰플 1개","price":8900,"qty":1.0,"cat":"미용·화장품"},{"name":"바지오 포켓 항산화 비타민 c","price":1990,"qty":10.0,"cat":"건강기능"},{"name":"천수흑진단","price":17900,"qty":10.0,"cat":"건강기능"},{"name":"대마종자유","price":5900,"qty":7.0,"cat":"건강기능"},{"name":"컬리케일","price":7900,"qty":6.0,"cat":"건강기능"},{"name":"천호엔케어 면역엔 알로에뮨","price":7900,"qty":6.0,"cat":"건강기능"},{"name":"레모나","price":5900,"qty":6.0,"cat":"건강기능"},{"name":"티나는 아티초크 1곽 14포","price":7900,"qty":5.0,"cat":"건강기능"},{"name":"그린클렌즈 파이토리셋","price":4900,"qty":5.0,"cat":"건강기능"},{"name":"프리미엄 우베파우더","price":9900,"qty":5.0,"cat":"건강기능"},{"name":"레몬석류즙","price":2500,"qty":4.0,"cat":"건강기능"},{"name":"포켓 혈당 바나바","price":1990,"qty":3.0,"cat":"건강기능"},{"name":"바지오 포켓 에너지케어 마그네슘","price":1990,"qty":3.0,"cat":"건강기능"},{"name":"뷰티라이프 글루타치온","price":4900,"qty":2.0,"cat":"건강기능"},{"name":"글루타치온 글로우샷 젤리","price":6900,"qty":2.0,"cat":"건강기능"},{"name":"바지오 말차 솔티드 카라멜 1세트","price":9900,"qty":2.0,"cat":"건강기능"},{"name":"보령 흑염소진액","price":14900,"qty":2.0,"cat":"건강기능"},{"name":"하루한포 액상 멜라토닌","price":6900,"qty":1.0,"cat":"건강기능"},{"name":"도피러스알엑스 질유산균 1세트","price":27900,"qty":1.0,"cat":"건강기능"},{"name":"비비슨 써니 비타민 구미 1곽","price":10900,"qty":1.0,"cat":"건강기능"},{"name":"이뮨샷 멀티비타민 스페셜","price":14900,"qty":1.0,"cat":"건강기능"},{"name":"이뮨샷 멀티비타민 액티브","price":14900,"qty":1.0,"cat":"건강기능"},{"name":"바지오 알파 CD 이지컷 파우더","price":4990,"qty":1.0,"cat":"건강기능"},{"name":"칼마디아 플러스","price":8900,"qty":1.0,"cat":"건강기능"},{"name":"코오롱 블랙마카 에너지업","price":6900,"qty":1.0,"cat":"건강기능"},{"name":"구강유산균","price":5900,"qty":1.0,"cat":"건강기능"},{"name":"비비슨 샤이니 비타민 C 구미","price":10900,"qty":1.0,"cat":"건강기능"}]};
+const CATS = ["전체","냉장냉동","상온·생활","상온·식품","미용·화장품","건강기능"];
+const fmt = n => n ? n.toLocaleString('ko-KR') + '원' : '';
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- tabs ---------- */
+const tabP = document.getElementById('tab-pickup');
+const tabO = document.getElementById('tab-onsite');
+const panP = document.getElementById('panel-pickup');
+const panO = document.getElementById('panel-onsite');
+function select(which){
+  const p = which === 'pickup';
+  tabP.setAttribute('aria-selected', p);
+  tabO.setAttribute('aria-selected', !p);
+  panP.classList.toggle('hidden', !p);
+  panO.classList.toggle('hidden', p);
+  window.scrollTo(0, 0);
+}
+tabP.addEventListener('click', () => select('pickup'));
+tabO.addEventListener('click', () => select('onsite'));
+
+/* ---------- onsite ---------- */
+let cat = '전체';
+let term = '';
+const qEl = document.getElementById('q');
+const chipsEl = document.getElementById('chips');
+const countEl = document.getElementById('count');
+const bodyEl = document.getElementById('onsite-body');
+const searchbar = document.getElementById('searchbar');
+
+const counts = {};
+DATA.onsite.forEach(it => counts[it.cat] = (counts[it.cat] || 0) + 1);
+
+function chip(label, n, active){
+  return `<button class="chip" type="button" aria-pressed="${active}" data-cat="${esc(label)}">${esc(label)}<span class="n">${n}</span></button>`;
+}
+chipsEl.innerHTML = CATS.map(c => chip(c, c === '전체' ? DATA.onsite.length : (counts[c] || 0), c === '전체')).join('');
+
+chipsEl.addEventListener('click', e => {
+  const b = e.target.closest('.chip');
+  if (!b) return;
+  cat = b.dataset.cat;
+  [...chipsEl.children].forEach(c => c.setAttribute('aria-pressed', c.dataset.cat === cat));
+  render();
+});
+
+function normQ(s){ return s.toLowerCase().replace(/[  ]+/g, ''); }
+
+function card(it){
+  const last = it.qty === 1;
+  return `<div class="rowcard">
+    <div class="main">
+      <span class="nm">${esc(it.name)}</span>
+      ${it.price ? `<span class="pr">${fmt(it.price)}</span>` : ''}
+    </div>
+    <div class="qty${last ? ' last' : ''}">
+      <span class="k">${last ? '마지막' : '남은 수량'}</span>
+      <span class="v">${it.qty}개</span>
+    </div>
+  </div>`;
+}
+
+function render(){
+  const t = normQ(term);
+  const list = DATA.onsite.filter(it =>
+    (cat === '전체' || it.cat === cat) &&
+    (!t || normQ(it.name).includes(t))
+  );
+  countEl.innerHTML = `총 <b>${list.length}</b>개 품목` + (t ? ` · “${esc(term)}” 검색 결과` : '');
+  if (!list.length){
+    bodyEl.innerHTML = `<div class="empty"><span class="big">🔎</span>찾으시는 상품이 없어요.<br>다른 이름으로 검색해 보시거나, 매장에 문의해 주세요.</div>`;
+    return;
+  }
+  if (cat !== '전체' || t){
+    bodyEl.innerHTML = `<div class="list">${list.map(card).join('')}</div>`;
+    return;
+  }
+  let html = '';
+  CATS.slice(1).forEach(c => {
+    const arr = list.filter(it => it.cat === c);
+    if (!arr.length) return;
+    html += `<div class="cathead">${esc(c)}<span class="num">${arr.length}</span><span class="line"></span></div>`;
+    html += `<div class="list">${arr.map(card).join('')}</div>`;
+  });
+  bodyEl.innerHTML = html;
+}
+
+qEl.addEventListener('input', () => {
+  term = qEl.value.trim();
+  searchbar.classList.toggle('has-value', !!qEl.value);
+  render();
+});
+document.getElementById('clear').addEventListener('click', () => {
+  qEl.value = ''; term = ''; searchbar.classList.remove('has-value'); render(); qEl.focus();
+});
+
+render();
+</script>
+</body>
+</html>
