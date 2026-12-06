@@ -379,7 +379,7 @@ function render(){
   CATS.slice(1).forEach(c => {
     const arr = list.filter(it => it.cat === c);
     if (!arr.length) return;
-    html += `<div class="cathead">${esc(c)}<span class="num">${arr.length}</span><span class="line"></span></div>`;
+    html += `<div class="cathead">${esc(c)}<span class="num">${counts[c] || 0}</span><span class="line"></span></div>`;
     html += `<div class="list">${arr.map(card).join('')}</div>`;
   });
   bodyEl.innerHTML = html;
