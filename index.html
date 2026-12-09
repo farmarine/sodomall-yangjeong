@@ -197,13 +197,21 @@
   @media (min-width:720px){ .freshlist{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px} }
 
   /* ---------- 입고 탭: 3구역 컴팩트 ---------- */
-  .pkchips{margin:12px 0 0}
+  .pkchips{margin:12px 0 0;flex-wrap:wrap;overflow:visible;row-gap:6px;padding-bottom:4px}
   .pkchips .chip{padding:8px 11px;font-size:12.5px}
   .pkchips .chip .n{font-size:11.5px;margin-left:2px}
   .pkzone{border-radius:16px;padding:11px 11px 12px;border:1px solid var(--line);background:var(--card);margin:12px 0 0}
   .pkzone.today{background:var(--last-soft);border:2px solid var(--last-line)}
   .pkzone.pre{background:var(--brand-soft);border:1px solid var(--brand-line)}
   .pkzone.plan{background:var(--card2)}
+  .pkzone.past{background:var(--card2);padding-bottom:10px}
+  .pkzone.past .zt{font-size:14.5px;color:var(--ink2)}
+  .pkzone.past .zs{margin:3px 0 8px;font-size:11.5px}
+  .pkzone.past .pkc{padding:7px 9px;background:var(--card)}
+  .pkzone.past .pkc .nm{font-size:13px}
+  .pkzone.past.last{border:1px dashed var(--last-line)}
+  .pkzone.past.last .zt{color:var(--last)}
+  .pkzone.past.last .zc{border-color:var(--last-line);color:var(--last)}
   .pkzone .zh{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
   .pkzone .zt{font-size:15.5px;font-weight:800;letter-spacing:-.01em}
   .pkzone.today .zt{color:var(--last)}
@@ -227,10 +235,12 @@
   .pkb.today{background:var(--last-soft);border-color:var(--last-line);color:var(--last)}
   .pkb.pre{background:#efeafb;border-color:#e0d5f7;color:#5b34a8}
   .pkb.plan{background:var(--new-soft);border-color:var(--new-line);color:var(--new)}
+  .pkb.last{background:var(--last);border-color:var(--last);color:#fff;font-size:11px;padding:2px 7px}
   @media (prefers-color-scheme:dark){
     .pkb.today{background:#331c26;border-color:#5a2a3a;color:#ff7ba6}
     .pkb.pre{background:#241c38;border-color:#352a4d;color:#b9a2ee}
     .pkb.plan{background:#2a2413;border-color:#4a3d1c;color:#f3c66b}
+    .pkb.last{background:#ff7ba6;border-color:#ff7ba6;color:#2a121a}
   }
   @media (min-width:720px){ .pkgrid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:9px} }
 
@@ -264,13 +274,13 @@
     <div class="meta">
       <span class="pill">📅 2026년 12월 9일 (수) 기준</span>
       <span class="pill">🏪 매장 방문 픽업</span>
-      <span class="pill">📥 당일픽업 6종 · 선입고 6종 · 12/9 입고 3종</span>
+      <span class="pill">📥 당일픽업 6 · 선입고 6 · 12/9 입고 3 · 12/8 입고 22 · 12/7 입고 7</span>
     </div>
   </header>
 
   <div class="tabs" role="tablist" aria-label="상품 구분">
     <button class="tab" id="tab-pickup" role="tab" aria-selected="true" aria-controls="panel-pickup">
-      <span class="em">📦</span>입고·픽업 <span class="cnt">15</span>
+      <span class="em">📦</span>입고·픽업 <span class="cnt">44</span>
     </button>
     <button class="tab" id="tab-onsite" role="tab" aria-selected="false" aria-controls="panel-onsite">
       <span class="em">🛒</span>현장판매 <span class="cnt">275</span>
@@ -279,13 +289,15 @@
 
   <!-- ============ 입고 · 픽업 ============ -->
   <section id="panel-pickup" role="tabpanel" aria-labelledby="tab-pickup">
-    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 영업일 3일간 매장 픽업 가능</b><br>12/8(어제)까지 입고된 잔여 재고는 <b>현장판매</b> 탭에서 확인하실 수 있어요.</div>
+    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 영업일 3일간 매장 픽업 가능</b><br>오늘(12/9)은 <b>12/7(월) 입고분의 마지막 픽업일</b>이에요. 12/7 이전 입고분의 잔여 재고는 <b>현장판매</b> 탭에서 확인하실 수 있어요.</div>
 
     <div class="chips pkchips" id="pk-chips" role="group" aria-label="입고 구분">
-      <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">15</span></button>
+      <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">44</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="today">당일픽업<span class="n">6</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="pre">선입고<span class="n">6</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="plan">12/9 입고<span class="n">3</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="d8">12/8 입고<span class="n">22</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="d7">12/7 입고<span class="n">7</span></button>
     </div>
 
     <div class="pkzone today" data-zone="today">
@@ -324,6 +336,49 @@
       </div>
     </div>
 
+    <div class="pkzone past" data-zone="d8">
+      <div class="zh"><span class="zt">📦 12월 8일 입고 상품</span><span class="zc">22종</span></div>
+      <div class="zs">픽업 <b>12/8(화)~12/10(목)</b> · 품절 표시는 사전 주문분만 픽업 가능해요.</div>
+      <div class="pkgrid">
+        <div class="pkc"><img class="th" src="thumbs/baked-egg.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">국내산 구운계란 1판 30구</span><span class="row"><span class="pr">7,500원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/pajimchi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">전라도 매운 실비 파김치 1kg</span><span class="row"><span class="pr">16,500원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/emong.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">딸기에몽 1번들</span><span class="row"><span class="pr">5,400원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/emong.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">초코에몽 1번들</span><span class="row"><span class="pr">5,400원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/jalkton.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">잘크톤 츄어블정 딸기</span><span class="row"><span class="pr">15,900원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/yuyumi-dye.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">유유미 삼푸형 염색제 다크브라운</span><span class="row"><span class="pr">4,990원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/tteokguk-tteok.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">일성방앗간 국산쌀 떡국떡</span><span class="row"><span class="pr">4,900원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/whisky.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">하일랜드 퀸 블렌디드 위스키 1+1</span><span class="row"><span class="pr">14,900원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/dalkbal.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">갓셰프 양념 국물닭발 1팩</span><span class="row"><span class="pr">6,990원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/banchan-3.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">양념깻잎</span><span class="row"><span class="pr">3,500원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/banchan-3.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">고들빼기무침</span><span class="row"><span class="pr">3,500원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/banchan-3.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">양념 무말랭이</span><span class="row"><span class="pr">3,500원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/altang.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">바다 남선생 고소한 알탕</span><span class="row"><span class="pr">7,900원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/seolhyang-special.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">임창범 설향딸기 특가</span><span class="row"><span class="pr out">8,900원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/fresh-eggs.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">국내산 신선 왕란 1판 30구</span><span class="row"><span class="pr out">6,800원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/emong.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">말차에몽 1번들</span><span class="row"><span class="pr out">5,400원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/sagol-yuksu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">모두의 사골육수 1곽</span><span class="row"><span class="pr out">8,900원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/yuyumi-dye.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">유유미 삼푸형 염색제 내추럴브라운</span><span class="row"><span class="pr out">4,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/omega3.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">조아제약 리포좀 오메가3</span><span class="row"><span class="pr out">3,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/potato-jelly.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">감자튀김 모양젤리 1박스</span><span class="row"><span class="pr out">1,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/kkosodak-kalguksu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">꼬소닭 들깨칼국수 밀키트 1팩</span><span class="row"><span class="pr out">5,900원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/jinju-ham.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">진주햄 천하장사 오리지널 1팩</span><span class="row"><span class="pr out">2,990원 · 품절</span></span></div></div>
+      </div>
+    </div>
+
+    <div class="pkzone past last" data-zone="d7">
+      <div class="zh"><span class="zt">📦 12월 7일 입고 상품</span><span class="zc">7종</span><span class="pkb last">오늘 마지막</span></div>
+      <div class="zs">픽업 <b>12/7(월)~12/9(수)</b> · <b>오늘(12/9)이 마지막 픽업일</b>이에요.</div>
+      <div class="pkgrid">
+        <div class="pkc"><img class="th" src="thumbs/apple-juice.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">밀양 얼음골 100% 사과즙 1박스</span><span class="row"><span class="pr">24,900원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/today-nurungji.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">오늘담음 누룽지 1팩</span><span class="row"><span class="pr">7,900원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/jeyuk-bokkeum.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">제육볶음 1팩</span><span class="row"><span class="pr">6,990원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/scallop-adductor.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">가리비 관자살 1팩</span><span class="row"><span class="pr">3,990원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/sipwon-bbang.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">십원빵 모짜렐라치즈맛 1개</span><span class="row"><span class="pr">2,190원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/seolhyang-special.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">설향딸기 특가 1통</span><span class="row"><span class="pr out">8,900원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/seolhyang-special.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">설향딸기 특가 2통</span><span class="row"><span class="pr out">17,000원 · 품절</span></span></div></div>
+      </div>
+    </div>
+
   </section>
 
   <!-- ============ 현장판매 ============ -->
@@ -348,7 +403,7 @@
 
   <footer>
     표시된 수량은 <b>마지막 정리 시점</b> 기준이며, 선착순 판매로 실제 매장 상황과 다를 수 있습니다.<br>
-    수량 기준: 12/8(화) 마감 실사 + 12/8(화) 입고 잔여(12/9 12시 재고 정리 기준) · 12/9 입고분 제외 · 마지막 확인 2026년 12월 9일 (수) 12:00</footer>
+    입고·픽업 목록: 재고시트 입고날짜 12/7~12/9 기준(12/9 12:05) · 입고일 포함 영업일 3일 픽업<br>    수량 기준: 12/8(화) 마감 실사 + 12/8(화) 입고 잔여(12/9 12시 재고 정리 기준) · 12/9 입고분 제외 · 마지막 확인 2026년 12월 9일 (수) 12:00</footer>
 </div>
 
 <script>
