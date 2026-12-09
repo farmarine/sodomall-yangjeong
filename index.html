@@ -197,7 +197,8 @@
   @media (min-width:720px){ .freshlist{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px} }
 
   /* ---------- 입고 탭: 3구역 컴팩트 ---------- */
-  .pkchips{margin:12px 0 0;flex-wrap:wrap;overflow:visible;row-gap:6px;padding-bottom:4px}
+  .pkchips{margin:12px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;overflow:visible;padding-bottom:4px}
+  .pkchips .chip{padding:9px 4px;font-size:12.5px;justify-content:center;min-width:0;text-align:center}
   .pkchips .chip{padding:8px 11px;font-size:12.5px}
   .pkchips .chip .n{font-size:11.5px;margin-left:2px}
   .pkzone{border-radius:16px;padding:11px 11px 12px;border:1px solid var(--line);background:var(--card);margin:12px 0 0}
@@ -242,6 +243,7 @@
     .pkb.plan{background:#2a2413;border-color:#4a3d1c;color:#f3c66b}
     .pkb.last{background:#ff7ba6;border-color:#ff7ba6;color:#2a121a}
   }
+  @media (min-width:560px){ .pkchips{display:flex;flex-wrap:wrap} }
   @media (min-width:720px){ .pkgrid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:9px} }
 
   .cathead{display:flex;align-items:center;gap:8px;margin:22px 0 9px;font-size:14.5px;font-weight:800}
