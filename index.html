@@ -204,6 +204,7 @@
   .pkzone{border-radius:16px;padding:11px 11px 12px;border:1px solid var(--line);background:var(--card);margin:12px 0 0}
   .pkzone.today{background:var(--last-soft);border:2px solid var(--last-line)}
   .pkzone.pre{background:var(--brand-soft);border:1px solid var(--brand-line)}
+  .pkzone.delay{background:var(--hot-soft);border:1px solid var(--hot-line)}
   .pkzone.plan{background:var(--card2)}
   .pkzone.past{background:var(--card2);padding-bottom:10px}
   .pkzone.past .zt{font-size:14.5px;color:var(--ink2)}
@@ -217,14 +218,17 @@
   .pkzone .zt{font-size:15.5px;font-weight:800;letter-spacing:-.01em}
   .pkzone.today .zt{color:var(--last)}
   .pkzone.pre .zt{color:var(--brand-2)}
+  .pkzone.delay .zt{color:var(--hot)}
   .pkzone .zc{font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
   .pkzone.today .zc{border-color:var(--last-line);color:var(--last)}
+  .pkzone.delay .zc{border-color:var(--hot-line);color:var(--hot)}
   .pkzone .zs{font-size:12px;color:var(--ink2);font-weight:600;line-height:1.5;margin:4px 0 9px}
   .pkzone .zs b{color:var(--ink);font-weight:800}
   .pkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:7px}
   .pkc{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;min-width:0}
   .pkzone.today .pkc{border-color:var(--last-line)}
   .pkzone.pre .pkc{border-color:var(--brand-line)}
+  .pkzone.delay .pkc{border-color:var(--hot-line)}
   .pkc .th{flex:0 0 auto;width:48px;height:48px;border-radius:9px;object-fit:cover;background:var(--card2);border:1px solid var(--line);display:block}
   .pkc .th.ph{display:flex;align-items:center;justify-content:center;font-size:19px;opacity:.5}
   .pkc .cb{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1 1 auto}
@@ -235,11 +239,15 @@
   .pkb{font-size:10.5px;font-weight:800;letter-spacing:-.01em;padding:1.5px 6px;border-radius:5px;border:1px solid transparent;white-space:nowrap;line-height:1.45}
   .pkb.today{background:var(--last-soft);border-color:var(--last-line);color:var(--last)}
   .pkb.pre{background:#efeafb;border-color:#e0d5f7;color:#5b34a8}
+  .pkb.delay{background:var(--hot-soft);border-color:var(--hot-line);color:var(--hot)}
+  .pkb.rest{background:#eaf6ea;border-color:#d5ecda;color:#2f7d3a}
   .pkb.plan{background:var(--new-soft);border-color:var(--new-line);color:var(--new)}
   .pkb.last{background:var(--last);border-color:var(--last);color:#fff;font-size:11px;padding:2px 7px}
   @media (prefers-color-scheme:dark){
     .pkb.today{background:#331c26;border-color:#5a2a3a;color:#ff7ba6}
     .pkb.pre{background:#241c38;border-color:#352a4d;color:#b9a2ee}
+    .pkb.delay{background:#33211a;border-color:#5c3521;color:#ff8f5a}
+    .pkb.rest{background:#162b1a;border-color:#233c28;color:#88cf9a}
     .pkb.plan{background:#2a2413;border-color:#4a3d1c;color:#f3c66b}
     .pkb.last{background:#ff7ba6;border-color:#ff7ba6;color:#2a121a}
   }
@@ -277,12 +285,13 @@
       <span class="pill">📅 2026년 12월 9일 (수) 기준</span>
       <span class="pill">🏪 매장 방문 픽업</span>
       <span class="pill">📥 12/7~12/9 입고 44종</span>
+      <span class="pill">⏳ 입고지연 4종 · 12/10</span>
     </div>
   </header>
 
   <div class="tabs" role="tablist" aria-label="상품 구분">
     <button class="tab" id="tab-pickup" role="tab" aria-selected="true" aria-controls="panel-pickup">
-      <span class="em">📦</span>입고·픽업 <span class="cnt">44</span>
+      <span class="em">📦</span>입고·픽업 <span class="cnt">48</span>
     </button>
     <button class="tab" id="tab-onsite" role="tab" aria-selected="false" aria-controls="panel-onsite">
       <span class="em">🛒</span>현장판매 <span class="cnt">275</span>
@@ -291,12 +300,13 @@
 
   <!-- ============ 입고 · 픽업 ============ -->
   <section id="panel-pickup" role="tabpanel" aria-labelledby="tab-pickup">
-    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 영업일 3일간 매장 픽업 가능</b><br>오늘(12/9)은 <b>12/7(월) 입고분의 마지막 픽업일</b>이에요. 12/7 이전 입고분의 잔여 재고는 <b>현장판매</b> 탭에서 확인하실 수 있어요.</div>
+    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 영업일 3일간 매장 픽업 가능</b><br>오늘(12/9)은 <b>12/7(월) 입고분의 마지막 픽업일</b>이에요. 12/7 이전 입고분의 잔여 재고는 <b>현장판매</b> 탭에서 확인하실 수 있어요.<br><b>⏳ 입고지연</b> 4종은 입고가 <b>12/10(목)</b>로 미뤄졌어요.</div>
 
     <div class="chips pkchips" id="pk-chips" role="group" aria-label="입고 구분">
-      <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">44</span></button>
+      <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">48</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="today">당일픽업<span class="n">6</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="pre">선입고<span class="n">6</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="delay">입고지연<span class="n">4</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="plan">12/9 입고<span class="n">3</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="d8">12/8 입고<span class="n">22</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="d7">12/7 입고<span class="n">7</span></button>
@@ -325,6 +335,17 @@
         <div class="pkc"><img class="th" src="thumbs/yogurt-mochi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">요거트 과일모찌 딸기</span><span class="row"><span class="pkb pre">12/10→12/9</span><span class="pr out">3,700원 · 품절</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/yogurt-mochi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">요거트 과일모찌 블루베리</span><span class="row"><span class="pkb pre">12/10→12/9</span><span class="pr out">3,700원 · 품절</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/yogurt-mochi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">요거트 과일모찌 망고</span><span class="row"><span class="pkb pre">12/10→12/9</span><span class="pr out">3,700원 · 품절</span></span></div></div>
+      </div>
+    </div>
+
+    <div class="pkzone delay" data-zone="delay">
+      <div class="zh"><span class="zt">⏳ 입고 지연</span><span class="zc">4종</span></div>
+      <div class="zs">입고가 <b>12/10(목)</b>로 미뤄진 상품입니다. 미뤄진 만큼 픽업도 <b>12/10(목)~12/12(토)</b>입니다.</div>
+      <div class="pkgrid">
+        <div class="pkc"><img class="th" src="thumbs/toks-clenze.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">ABC 48시간 톡스 클렌즈주스 1병</span><span class="row"><span class="pkb delay">12/9→12/10</span><span class="pr out">7,900원 · 예약마감</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/padak-kkochi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">대구맛집 이자카야 파닭꼬치 1세트</span><span class="row"><span class="pkb delay">12/9→12/10</span><span class="pr">8,900원</span><span class="pkb rest">잔여 2개</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/chonggak-kimchi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">국내산 귀빈정 진국 총각김치</span><span class="row"><span class="pkb delay">12/9→12/10</span><span class="pr out">8,900원 · 예약마감</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/roze-jjimdak.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">the미식 매콤 로제찜닭 1팩</span><span class="row"><span class="pkb delay">12/8→12/10</span><span class="pr out">5,900원 · 예약마감</span></span></div></div>
       </div>
     </div>
 
@@ -405,7 +426,7 @@
 
   <footer>
     표시된 수량은 <b>마지막 정리 시점</b> 기준이며, 선착순 판매로 실제 매장 상황과 다를 수 있습니다.<br>
-    입고·픽업 목록: 재고시트 입고날짜 12/7~12/9 기준(12/9 12:05) · 입고일 포함 영업일 3일 픽업<br>    수량 기준: 12/8(화) 마감 실사 + 12/8(화) 입고 잔여(12/9 12시 재고 정리 기준) · 12/9 입고분 제외 · 마지막 확인 2026년 12월 9일 (수) 12:00</footer>
+    입고·픽업 목록: 재고시트 입고날짜 12/7~12/9 기준(12/9 12:05) · 입고일 포함 영업일 3일 픽업<br>    입고지연 4종: 12/10(목) 입고 예정 · 12/9 14:45 반영<br>    수량 기준: 12/8(화) 마감 실사 + 12/8(화) 입고 잔여(12/9 12시 재고 정리 기준) · 12/9 입고분 제외 · 마지막 확인 2026년 12월 9일 (수) 12:00</footer>
 </div>
 
 <script>
