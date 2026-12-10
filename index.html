@@ -16,6 +16,7 @@
     --hot:#e8590c; --hot-soft:#fff1e6; --hot-line:#f7c8a8;
     --last:#d6336c; --last-soft:#fff0f5; --last-line:#f3b6c9; --brand-line:#ddcdf2;
     --new:#b45309; --new-soft:#fffaeb; --new-line:#f2dda5;
+    --done:#2f7d3a; --done-soft:#eef8f0; --done-line:#cbe6d2;
     --shadow:0 1px 2px rgba(16,18,22,.05),0 8px 24px -18px rgba(16,18,22,.35);
   }
   @media (prefers-color-scheme: dark){
@@ -27,6 +28,7 @@
       --hot:#ff8f5a; --hot-soft:#33211a; --hot-line:#5c3521;
       --last:#ff7ba6; --last-soft:#331c26; --last-line:#5a2a3a; --brand-line:#3d3348;
       --new:#f3c66b; --new-soft:#2a2413; --new-line:#4a3d1c;
+      --done:#88cf9a; --done-soft:#162b1a; --done-line:#233c28;
       --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 26px -20px rgba(0,0,0,.9);
     }
   }
@@ -208,6 +210,7 @@
   .pkzone.today{background:var(--last-soft);border:2px solid var(--last-line)}
   .pkzone.pre{background:var(--brand-soft);border:1px solid var(--brand-line)}
   .pkzone.delay{background:var(--hot-soft);border:1px solid var(--hot-line)}
+  .pkzone.done{background:var(--done-soft);border:2px solid var(--done-line)}
   .pkzone.plan{background:var(--card2)}
   .pkzone.past{background:var(--card2);padding-bottom:10px}
   .pkzone.past .zt{font-size:14.5px;color:var(--ink2)}
@@ -222,9 +225,11 @@
   .pkzone.today .zt{color:var(--last)}
   .pkzone.pre .zt{color:var(--brand-2)}
   .pkzone.delay .zt{color:var(--hot)}
+  .pkzone.done .zt{color:var(--done)}
   .pkzone .zc{font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
   .pkzone.today .zc{border-color:var(--last-line);color:var(--last)}
   .pkzone.delay .zc{border-color:var(--hot-line);color:var(--hot)}
+  .pkzone.done .zc{border-color:var(--done-line);color:var(--done)}
   .pkzone .zs{font-size:12px;color:var(--ink2);font-weight:600;line-height:1.5;margin:4px 0 9px}
   .pkzone .zs b{color:var(--ink);font-weight:800}
   .pkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:7px}
@@ -232,6 +237,7 @@
   .pkzone.today .pkc{border-color:var(--last-line)}
   .pkzone.pre .pkc{border-color:var(--brand-line)}
   .pkzone.delay .pkc{border-color:var(--hot-line)}
+  .pkzone.done .pkc{border-color:var(--done-line)}
   .pkc .th{flex:0 0 auto;width:48px;height:48px;border-radius:9px;object-fit:cover;background:var(--card2);border:1px solid var(--line);display:block}
   .pkc .th.ph{display:flex;align-items:center;justify-content:center;font-size:19px;opacity:.5}
   .pkc .cb{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1 1 auto}
@@ -243,6 +249,7 @@
   .pkb.today{background:var(--last-soft);border-color:var(--last-line);color:var(--last)}
   .pkb.pre{background:#efeafb;border-color:#e0d5f7;color:#5b34a8}
   .pkb.delay{background:var(--hot-soft);border-color:var(--hot-line);color:var(--hot)}
+  .pkb.done{background:var(--done);border-color:var(--done);color:#fff}
   .pkb.rest{background:#eaf6ea;border-color:#d5ecda;color:#2f7d3a}
   .pkb.plan{background:var(--new-soft);border-color:var(--new-line);color:var(--new)}
   .pkb.last{background:var(--last);border-color:var(--last);color:#fff;font-size:11px;padding:2px 7px}
@@ -250,6 +257,7 @@
     .pkb.today{background:#331c26;border-color:#5a2a3a;color:#ff7ba6}
     .pkb.pre{background:#241c38;border-color:#352a4d;color:#b9a2ee}
     .pkb.delay{background:#33211a;border-color:#5c3521;color:#ff8f5a}
+    .pkb.done{background:var(--done);border-color:var(--done);color:#12241a}
     .pkb.rest{background:#162b1a;border-color:#233c28;color:#88cf9a}
     .pkb.plan{background:#2a2413;border-color:#4a3d1c;color:#f3c66b}
     .pkb.last{background:#ff7ba6;border-color:#ff7ba6;color:#2a121a}
@@ -300,15 +308,16 @@
     <div class="meta">
       <span class="pill">📅 2026년 12월 10일 (목) 기준</span>
       <span class="pill">🏪 매장 방문 픽업</span>
-      <span class="pill">📥 12/8~12/10 입고 46종</span>
-      <span class="pill">⏳ 입고지연 15종 · 12/11 도착</span>
+      <span class="pill">📥 12/8~12/10 입고 54종</span>
+      <span class="pill">✅ 입고완료 8종 · 12/10 도착</span>
+      <span class="pill">⏳ 입고지연 7종 · 12/11 도착</span>
     </div>
   </header>
 
   <section class="delaybanner" aria-label="입고지연 안내">
-    <div class="dbt"><span>📢</span>입고지연 안내 · <b>15종</b> 12/11(금) 입고 변경</div>
-    <div class="dbs">아래 <b>15종</b>은 입고가 <b>12/11(금)</b>로 하루 미뤄졌어요. 예약(주문) 수량은 그대로 유지되고, 픽업은 <b>12/11(금)~12/14(월)</b>입니다. 착오 없으시길 바랍니다 🙏</div>
-    <ul><li>밀키요 보틀 요거트 블루베리 1병</li><li>밀키요 보틀 요거트 딸기 1병</li><li>밀키요 보틀 요거트 플레인 1병</li><li>우유크림 롤케이크 1+1</li><li>크림치즈 티라미슈 1+1</li><li>빼빼곤약 소고기미역국밥</li><li>탕후루 블랙사파이어 1개</li><li>탕후루 감귤 1개</li><li>탕후루 딸기 1개</li><li>종아리 릴렉스링 1세트(2개)</li><li>명장 김치찌개 찜</li><li>크리스피 야채칩 믹스</li><li>크리스피 트러플 표고버섯 스낵</li><li>구워먹는 치즈 가래떡 1봉</li><li>the미식 매콤 로제찜닭 1팩</li></ul>
+    <div class="dbt"><span>📢</span>입고지연 안내 · <b>7종</b> 12/11(금) 입고 변경</div>
+    <div class="dbs">아래 <b>7종</b>은 입고가 <b>12/11(금)</b>로 하루 미뤄졌어요. 예약(주문) 수량은 그대로 유지되고, 픽업은 <b>12/11(금)~12/14(월)</b>입니다.<br><b>✅ 티라미슈 · 아이스탕후루 3종 · 야채칩 · 표고버섯 스낵 · 치즈 가래떡 · 로제찜닭 8종은 오늘(12/10) 도착</b>해 지연 목록에서 빠졌습니다. 픽업은 <b>12/10(목)~12/12(토)</b>예요.</div>
+    <ul><li>밀키요 보틀 요거트 블루베리 1병</li><li>밀키요 보틀 요거트 딸기 1병</li><li>밀키요 보틀 요거트 플레인 1병</li><li>우유크림 롤케이크 1+1</li><li>빼빼곤약 소고기미역국밥</li><li>종아리 릴렉스링 1세트(2개)</li><li>명장 김치찌개 찜</li></ul>
   </section>
 
   <div class="tabs" role="tablist" aria-label="상품 구분">
@@ -322,12 +331,13 @@
 
   <!-- ============ 입고 · 픽업 ============ -->
   <section id="panel-pickup" role="tabpanel" aria-labelledby="tab-pickup">
-    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 영업일 3일간 매장 픽업 가능</b><br>오늘(12/10)은 <b>12/8(화) 입고분의 마지막 픽업일</b>이에요. 12/8 이전 입고분의 잔여 재고는 <b>현장판매</b> 탭에서 확인하실 수 있어요.<br><b>⏳ 입고지연 15종</b>은 <b>12/11(금) 도착</b> 예정이에요. 픽업은 12/11(금)~12/14(월)입니다.</div>
+    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 영업일 3일간 매장 픽업 가능</b><br>오늘(12/10)은 <b>12/8(화) 입고분의 마지막 픽업일</b>이에요. 12/8 이전 입고분의 잔여 재고는 <b>현장판매</b> 탭에서 확인하실 수 있어요.<br><b>⏳ 입고지연 7종</b>은 <b>12/11(금) 도착</b> 예정이에요. 픽업은 12/11(금)~12/14(월)입니다.<br><b>✅ 입고완료 8종</b>은 당초 12/11 예정이었지만 <b>오늘(12/10) 도착</b>해 지금부터 픽업 가능합니다(12/10~12/12).</div>
 
     <div class="chips pkchips" id="pk-chips" role="group" aria-label="입고 구분">
       <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">61</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="plan">12/10 입고<span class="n">8</span></button>
-      <button class="chip" type="button" aria-pressed="false" data-f="delay">입고지연<span class="n">15</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="done">입고완료<span class="n">8</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="delay">입고지연<span class="n">7</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="d9">12/9 입고<span class="n">15</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="d8">12/8 입고<span class="n">23</span></button>
     </div>
@@ -347,25 +357,32 @@
       </div>
     </div>
 
+    <div class="pkzone done" data-zone="done">
+      <div class="zh"><span class="zt">✅ 12/10(목) 입고완료 · 당초 12/11 지연분</span><span class="zc">8종</span></div>
+      <div class="zs">입고가 <b>12/11(금)</b>로 미뤄졌던 <b>8종</b>이 오늘(12/10) 매장에 <b>도착</b>했어요. 예약하신 분들은 <b>오늘부터</b> 픽업 가능하고, 픽업 기간은 <b>12/10(목)~12/12(토)</b>입니다. 전량 예약 마감이라 남는 수량은 없어요.<br>※ <b>크림치즈 티라미슈</b>는 주문서에서 <b>우유크림 롤케이크와 한 상품(2종 옵션)</b>으로 묶여 있어 주문서 수령일은 12/11(금)로 표시되지만, 오늘부터 매장 수령이 가능합니다.</div>
+      <div class="pkgrid">
+        <div class="pkc"><img class="th" src="thumbs/rollcake.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크림치즈 티라미슈 1+1</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">9,900원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 블랙사파이어 1개</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">2,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 감귤 1개</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">2,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 딸기 1개</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">2,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/veggie-chip.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크리스피 야채칩 믹스</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">1,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/truffle-mushroom.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크리스피 트러플 표고버섯 스낵</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">1,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/garaetteok.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">구워먹는 치즈 가래떡 1봉</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">3,900원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/roze-jjimdak.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">the미식 매콤 로제찜닭 1팩</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">5,900원 · 품절</span></span></div></div>
+      </div>
+    </div>
+
     <div class="pkzone delay" data-zone="delay">
-      <div class="zh"><span class="zt">⏳ 입고 지연 → 12/11(금) 도착</span><span class="zc">15종</span></div>
-      <div class="zs"><b>12/10 입고 예정이던 15종</b>이 <b>12/11(금)</b>로 하루 미뤄졌어요. 예약 수량은 그대로 유지되고, 픽업은 <b>12/11(금)~12/14(월)</b>입니다. 도착 후 남는 수량은 <b>현장판매</b> 탭에서 안내드릴게요.</div>
+      <div class="zh"><span class="zt">⏳ 입고 지연 → 12/11(금) 도착</span><span class="zc">7종</span></div>
+      <div class="zs"><b>12/10 입고 예정이던 7종</b>이 <b>12/11(금)</b>로 하루 미뤄졌어요. 예약 수량은 그대로 유지되고, 픽업은 <b>12/11(금)~12/14(월)</b>입니다. 도착 후 남는 수량은 <b>현장판매</b> 탭에서 안내드릴게요.</div>
       <div class="pkgrid">
         <div class="pkc"><span class="th ph">🥛</span><div class="cb"><span class="nm">밀키요 보틀 요거트 블루베리 1병</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">6,900원</span></span></div></div>
         <div class="pkc"><span class="th ph">🥛</span><div class="cb"><span class="nm">밀키요 보틀 요거트 딸기 1병</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">6,900원</span></span></div></div>
         <div class="pkc"><span class="th ph">🥛</span><div class="cb"><span class="nm">밀키요 보틀 요거트 플레인 1병</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">6,900원</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/rollcake.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">우유크림 롤케이크 1+1</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">9,900원</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/rollcake.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크림치즈 티라미슈 1+1</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">9,900원</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/gonak-miyukguk.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">빼빼곤약 소고기미역국밥</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">3,900원</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 블랙사파이어 1개</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">2,990원</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 감귤 1개</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">2,990원</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 딸기 1개</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">2,990원</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/calf-ring.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">종아리 릴렉스링 1세트(2개)</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">1,900원</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/myungjang-kimchi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">명장 김치찌개 찜</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">2,890원</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/veggie-chip.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크리스피 야채칩 믹스</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">1,990원</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/truffle-mushroom.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크리스피 트러플 표고버섯 스낵</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">1,990원</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/garaetteok.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">구워먹는 치즈 가래떡 1봉</span><span class="row"><span class="pkb delay">12/10→12/11</span><span class="pr">3,900원</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/roze-jjimdak.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">the미식 매콤 로제찜닭 1팩</span><span class="row"><span class="pkb delay">12/8→12/11</span><span class="pr">5,900원</span></span></div></div>
       </div>
     </div>
 
@@ -430,7 +447,7 @@
       아래 수량은 매장에 남아 있는 수량이며, 먼저 오시는 분께 판매됩니다.<br>
       오늘(12/10) 입고 상품은 수량이 확정되지 않아 이 목록에서 뺐습니다. 위 <b>입고 · 픽업 상품</b> 탭에서 확인하실 수 있어요.<br>
       아래는 <b>12/9(목) · 12/8(화) 입고 잔여분</b>과 그 이전 입고분 중 매장에 남아 있는 재고입니다.<br>
-      입고지연 15종은 <b>12/11(금)</b> 입고 예정이라 아직 수량이 잡히지 않았어요.
+      입고지연 7종은 <b>12/11(금)</b> 입고 예정이라 아직 수량이 잡히지 않았어요. 오늘(12/10) 도착한 <b>입고완료 8종</b>은 전량 예약 마감이에요.
     </div>
 
     <div class="searchbar" id="searchbar">
@@ -446,9 +463,9 @@
 
   <footer>
     표시된 수량은 <b>마지막 정리 시점</b> 기준이며, 선착순 판매로 실제 매장 상황과 다를 수 있습니다.<br>
-    입고·픽업 목록: 재고시트 입고날짜 12/8~12/10 기준(12:00 반영) · 입고일 포함 영업일 3일 픽업<br>
-    입고지연 15종: 12/11(금) 입고 예정 · 12:00 반영<br>
-    수량 기준: 재고시트(12/10·12/9·12/8 입고 잔여) + 현장판매수량 실사 · 12/10 입고분은 현장판매에서 제외 · 마지막 확인 2026년 12월 10일 (목) 12:00</footer>
+    입고·픽업 목록: 재고시트 입고날짜 12/8~12/10 기준(16:55 반영) · 입고일 포함 영업일 3일 픽업<br>
+    입고완료 8종: 12/10(목) 도착 · 16:55 반영 / 입고지연 7종: 12/11(금) 입고 예정<br>
+    수량 기준: 재고시트(12/10·12/9·12/8 입고 잔여) + 현장판매수량 실사 · 12/10 입고분은 현장판매에서 제외 · 마지막 확인 2026년 12월 10일 (목) 16:55</footer>
 </div>
 
 <script>
