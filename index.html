@@ -245,6 +245,14 @@
   .pkc .row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
   .pkc .pr{font-size:12.5px;font-weight:800;color:var(--brand-2)}
   .pkc .pr.out{color:var(--muted);font-weight:700}
+  .pkc.grp{align-items:flex-start}
+  .pkc .vs{font-size:11px;color:var(--ink2);font-weight:700;line-height:1.35;letter-spacing:-.01em}
+  .pkc .opts{display:flex;flex-wrap:wrap;gap:4px}
+  .pkc .opt{font-size:10.5px;font-weight:700;line-height:1.5;padding:1px 6px;border-radius:6px;
+    background:var(--card2);border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
+  .pkc .opt b{font-weight:800;color:#2f7d3a}
+  .pkc .opt.out{color:var(--muted);background:transparent;border-style:dashed}
+  @media (prefers-color-scheme:dark){ .pkc .opt b{color:#88cf9a} }
   .pkb{font-size:10.5px;font-weight:800;letter-spacing:-.01em;padding:1.5px 6px;border-radius:5px;border:1px solid transparent;white-space:nowrap;line-height:1.45}
   .pkb.today{background:var(--last-soft);border-color:var(--last-line);color:var(--last)}
   .pkb.pre{background:#efeafb;border-color:#e0d5f7;color:#5b34a8}
@@ -310,14 +318,14 @@
       <span class="pill">🏪 매장 방문 픽업</span>
       <span class="pill">📥 12/8~12/11 입고 61종</span>
       <span class="pill">✅ 입고완료 9종 · 12/10 도착</span>
-      <span class="pill">⏳ 입고지연 18종 · 12/14(월) 도착</span>
+      <span class="pill">⏳ 12/14(월) 입고 변경 안내</span>
     </div>
   </header>
 
-  <section class="delaybanner" aria-label="입고지연 안내">
-    <div class="dbt"><span>📢</span>입고지연 안내 · <b>18종</b> 12/14(월) 입고 변경</div>
-    <div class="dbs">아래 <b>18종</b>은 입고가 <b>12/14(월)</b>로 미뤄졌어요. 예약(주문) 수량은 그대로 유지되고, 픽업은 <b>12/14(월)~12/16(수)</b>입니다.<br>내일 <b>12/11(금) 정상 입고 6종</b>은 <b>도라지캔디 · 작두콩차 · 부산물떡과 꼬치어묵 · 대패삼겹살 · 빼빼곤약 미역국밥 · 이유즈 종아리 압박스타킹(선입고)</b>이고, 픽업은 <b>12/11(금)~12/14(월)</b>이에요.<br><b>✅ 티라미슈 · 우유크림 롤케이크 · 아이스탕후루 3종 · 야채칩 · 표고버섯 스낵 · 치즈 가래떡 · 로제찜닭 9종</b>은 오늘(12/10) 도착해 픽업 중입니다(<b>12/10~12/12</b>).</div>
-    <ul><li>크레잇 즉석밥 1세트</li><li>바른 꿀호떡 1봉</li><li>형부 부대모듬소세지 1팩</li><li>명장 김치찌개 &amp; 찜</li><li>칼칼한 얼큰 수제비</li><li>한우 견과 육포 1봉</li><li>한우육포 1봉</li><li>그레인온 파로 곡물</li><li>그레인온 파인애플키위 효소</li><li>그루비칩 핫스파이시맛</li><li>그루비칩 나쵸치즈맛</li><li>서가앤쿡 목살 스테이크</li><li>종아리 릴렉스링 1세트(2개)</li><li>체다링 바삭 포테이토피자</li><li>체다링 딥치즈 불고기피자</li><li>밀키요 보틀 요거트 블루베리 1병</li><li>밀키요 보틀 요거트 딸기 1병</li><li>밀키요 보틀 요거트 플레인 1병</li></ul>
+  <section class="delaybanner" aria-label="입고 일정 변경 안내">
+    <div class="dbt"><span>📢</span>입고 일정 변경 안내 · 12/14(월) 도착</div>
+    <div class="dbs">아래 품목은 입고가 <b>12/14(월)</b>로 미뤄졌어요. 예약(주문) 수량은 그대로 유지되고, 픽업은 <b>12/14(월)~12/16(수)</b>입니다.<br>내일 <b>12/11(금) 정상 입고 6종</b>은 <b>도라지캔디 · 작두콩차 · 부산물떡과 꼬치어묵 · 대패삼겹살 · 빼빼곤약 미역국밥 · 이유즈 종아리 압박스타킹(선입고)</b>이고, 픽업은 <b>12/11(금)~12/14(월)</b>이에요.<br><b>✅ 티라미슈 · 우유크림 롤케이크 · 아이스탕후루 3종 · 야채칩 · 표고버섯 스낵 · 치즈 가래떡 · 로제찜닭 9종</b>은 오늘(12/10) 도착해 픽업 중입니다(<b>12/10~12/12</b>).</div>
+    <ul><li>크레잇 즉석밥 1세트</li><li>바른 꿀호떡 1봉</li><li>형부 부대모듬소세지 1팩</li><li>명장 김치찌개 &amp; 찜</li><li>얼큰 수제비 1팩</li><li>한우 육포 2종 (견과·일반)</li><li>그레인온 2종 (파로 곡물·파인애플키위 효소)</li><li>그루비칩 2종 (핫스파이시·나쵸치즈)</li><li>서가앤쿡 목살 스테이크</li><li>종아리 릴렉스링 1세트</li><li>체다링 피자 2종 (포테이토·불고기)</li><li>밀키요 보틀 요거트 3종 (블루베리·딸기·플레인)</li></ul>
   </section>
 
   <div class="tabs" role="tablist" aria-label="상품 구분">
@@ -331,14 +339,14 @@
 
   <!-- ============ 입고 · 픽업 ============ -->
   <section id="panel-pickup" role="tabpanel" aria-labelledby="tab-pickup">
-    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 영업일 3일간 매장 픽업 가능</b><br>오늘(12/10)은 <b>12/8(화) 입고분의 마지막 픽업일</b>이에요. 12/8 이전 입고분의 잔여 재고는 <b>현장판매</b> 탭에서 확인하실 수 있어요.<br><b>📦 내일 12/11(금) 입고 6종</b>은 픽업 <b>12/11(금)~12/14(월)</b>입니다(이유즈 종아리 압박스타킹은 선입고).<br><b>⏳ 입고지연 18종</b>은 <b>12/14(월) 도착</b> 예정이에요. 픽업은 12/14(월)~12/16(수)입니다.<br><b>✅ 입고완료 9종</b>은 당초 12/11 예정이었지만 <b>오늘(12/10) 도착</b>해 지금부터 픽업 가능합니다(12/10~12/12).</div>
+    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 영업일 3일간 매장 픽업 가능</b><br>오늘(12/10)은 <b>12/8(화) 입고분의 마지막 픽업일</b>이에요. 12/8 이전 입고분의 잔여 재고는 <b>현장판매</b> 탭에서 확인하실 수 있어요.<br><b>📦 내일 12/11(금) 입고 6종</b>은 픽업 <b>12/11(금)~12/14(월)</b>입니다(이유즈 종아리 압박스타킹은 선입고).<br><b>⏳ 입고 일정이 바뀐 품목</b>은 <b>12/14(월) 도착</b> 예정이에요. 픽업은 12/14(월)~12/16(수)입니다.<br><b>✅ 입고완료 9종</b>은 당초 12/11 예정이었지만 <b>오늘(12/10) 도착</b>해 지금부터 픽업 가능합니다(12/10~12/12).</div>
 
     <div class="chips pkchips" id="pk-chips" role="group" aria-label="입고 구분">
       <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">79</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="d11">12/11 입고<span class="n">6</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="plan">12/10 입고<span class="n">8</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="done">입고완료<span class="n">9</span></button>
-      <button class="chip" type="button" aria-pressed="false" data-f="delay">입고지연<span class="n">18</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="delay">입고지연</button>
       <button class="chip" type="button" aria-pressed="false" data-f="d9">12/9 입고<span class="n">15</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="d8">12/8 입고<span class="n">23</span></button>
     </div>
@@ -388,27 +396,21 @@
     </div>
 
     <div class="pkzone delay" data-zone="delay">
-      <div class="zh"><span class="zt">⏳ 입고 지연 → 12/14(월) 도착</span><span class="zc">18종</span></div>
-      <div class="zs"><b>12/11·12/10 입고 예정이던 18종</b>이 <b>12/14(월)</b>로 미뤄졌어요. 예약 수량은 그대로 유지되고, 픽업은 <b>12/14(월)~12/16(수)</b>입니다.<br><b>품절</b> 표시는 사전 주문분만 픽업 가능하다는 뜻이고, 도착 후 남는 수량은 <b>현장판매</b> 탭에서 안내드릴게요.</div>
+      <div class="zh"><span class="zt">⏳ 입고 일정 변경 → 12/14(월) 도착</span></div>
+      <div class="zs"><b>12/11·12/10</b> 입고 예정이던 상품이 <b>12/14(월)</b>로 미뤄졌어요. 예약 수량은 그대로 유지되고, 픽업은 <b>12/14(월)~12/16(수)</b>입니다.<br><b>품절</b> 표시는 사전 주문분만 픽업 가능하다는 뜻이고, 도착 후 남는 수량은 <b>현장판매</b> 탭에서 안내드릴게요.<br>같은 상품의 여러 가지(맛·종류)는 한 카드에 묶어 안내드려요.</div>
       <div class="pkgrid">
         <div class="pkc"><span class="th ph">🍚</span><div class="cb"><span class="nm">크레잇 즉석밥 1세트 (9개)</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pkb rest">잔여 3개</span><span class="pr">7,900원</span></span></div></div>
         <div class="pkc"><span class="th ph">🥞</span><div class="cb"><span class="nm">바른 꿀호떡 1봉 (70g×5개)</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pkb rest">잔여 1개</span><span class="pr">5,900원</span></span></div></div>
         <div class="pkc"><span class="th ph">🌭</span><div class="cb"><span class="nm">형부 부대모듬소세지 1팩 (250g)</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pkb rest">잔여 1개</span><span class="pr">2,190원</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/myungjang-kimchi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">명장 김치찌개 &amp; 찜</span><span class="row"><span class="pkb delay">12/10→12/14</span><span class="pr out">2,890원 · 품절</span></span></div></div>
         <div class="pkc"><span class="th ph">🍲</span><div class="cb"><span class="nm">칼칼한 얼큰 수제비</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pr out">4,900원 · 품절</span></span></div></div>
-        <div class="pkc"><span class="th ph">🥩</span><div class="cb"><span class="nm">한우 견과 육포 1봉</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pkb rest">잔여 5개</span><span class="pr">1,890원</span></span></div></div>
-        <div class="pkc"><span class="th ph">🥩</span><div class="cb"><span class="nm">한우육포 1봉</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pkb rest">잔여 14개</span><span class="pr">1,890원</span></span></div></div>
-        <div class="pkc"><span class="th ph">🌾</span><div class="cb"><span class="nm">그레인온 파로 곡물</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pkb rest">잔여 1개</span><span class="pr">7,900원</span></span></div></div>
-        <div class="pkc"><span class="th ph">🍍</span><div class="cb"><span class="nm">그레인온 파인애플키위 효소</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pr out">7,900원 · 품절</span></span></div></div>
-        <div class="pkc"><span class="th ph">🍟</span><div class="cb"><span class="nm">그루비칩 핫스파이시맛</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pr out">3,900원 · 품절</span></span></div></div>
-        <div class="pkc"><span class="th ph">🍟</span><div class="cb"><span class="nm">그루비칩 나쵸치즈맛</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pr out">3,900원 · 품절</span></span></div></div>
+        <div class="pkc grp"><span class="th ph">🥩</span><div class="cb"><span class="nm">한우 육포 2종</span><span class="vs">견과 · 일반</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pr">1,890원</span></span><span class="opts"><span class="opt">견과 <b>잔여 5개</b></span><span class="opt">일반 <b>잔여 14개</b></span></span></div></div>
+        <div class="pkc grp"><span class="th ph">🌾</span><div class="cb"><span class="nm">그레인온 2종</span><span class="vs">파로 곡물 · 파인애플키위 효소</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pr">7,900원</span></span><span class="opts"><span class="opt">파로 곡물 <b>잔여 1개</b></span><span class="opt out">파인애플키위 품절</span></span></div></div>
+        <div class="pkc grp"><span class="th ph">🍟</span><div class="cb"><span class="nm">그루비칩 2종</span><span class="vs">핫스파이시 · 나쵸치즈</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pr out">3,900원 · 2종 모두 품절</span></span></div></div>
         <div class="pkc"><span class="th ph">🥩</span><div class="cb"><span class="nm">서가앤쿡 목살 스테이크</span><span class="row"><span class="pkb delay">12/10→12/14</span><span class="pr out">7,990원 · 품절</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/calf-ring.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">종아리 릴렉스링 1세트 (2개)</span><span class="row"><span class="pkb delay">12/10→12/14</span><span class="pkb rest">잔여 1개</span><span class="pr">1,900원</span></span></div></div>
-        <div class="pkc"><span class="th ph">🍕</span><div class="cb"><span class="nm">체다링 바삭 포테이토피자</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pr out">8,900원 · 품절</span></span></div></div>
-        <div class="pkc"><span class="th ph">🍕</span><div class="cb"><span class="nm">체다링 딥치즈 불고기피자</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pr out">8,900원 · 품절</span></span></div></div>
-        <div class="pkc"><span class="th ph">🥛</span><div class="cb"><span class="nm">밀키요 보틀 요거트 블루베리 1병</span><span class="row"><span class="pkb delay">12/10→12/14</span><span class="pr out">6,900원 · 품절</span></span></div></div>
-        <div class="pkc"><span class="th ph">🥛</span><div class="cb"><span class="nm">밀키요 보틀 요거트 딸기 1병</span><span class="row"><span class="pkb delay">12/10→12/14</span><span class="pkb rest">잔여 6개</span><span class="pr">6,900원</span></span></div></div>
-        <div class="pkc"><span class="th ph">🥛</span><div class="cb"><span class="nm">밀키요 보틀 요거트 플레인 1병</span><span class="row"><span class="pkb delay">12/10→12/14</span><span class="pr out">6,900원 · 품절</span></span></div></div>
+        <div class="pkc grp"><span class="th ph">🍕</span><div class="cb"><span class="nm">체다링 피자 2종</span><span class="vs">바삭 포테이토 · 딥치즈 불고기</span><span class="row"><span class="pkb delay">12/11→12/14</span><span class="pr out">8,900원 · 2종 모두 품절</span></span></div></div>
+        <div class="pkc grp"><span class="th ph">🥛</span><div class="cb"><span class="nm">밀키요 보틀 요거트 3종</span><span class="vs">블루베리 · 딸기 · 플레인</span><span class="row"><span class="pkb delay">12/10→12/14</span><span class="pr">6,900원</span></span><span class="opts"><span class="opt out">블루베리 품절</span><span class="opt">딸기 <b>잔여 6개</b></span><span class="opt out">플레인 품절</span></span></div></div>
       </div>
     </div>
 
@@ -473,7 +475,7 @@
       아래 수량은 매장에 남아 있는 수량이며, 먼저 오시는 분께 판매됩니다.<br>
       오늘(12/10) 입고 상품은 수량이 확정되지 않아 이 목록에서 뺐습니다. 위 <b>입고 · 픽업 상품</b> 탭에서 확인하실 수 있어요.<br>
       아래는 <b>12/9(목) · 12/8(화) 입고 잔여분</b>과 그 이전 입고분 중 매장에 남아 있는 재고입니다.<br>
-      입고지연 18종은 <b>12/14(월)</b> 입고 예정이고, 내일(12/11) 입고 6종도 수량이 확정되지 않아 이 목록에서 뺐습니다. 오늘(12/10) 도착한 <b>입고완료 9종</b>은 전량 예약 마감이에요.
+      입고가 <b>12/14(월)</b>로 바뀐 품목은 아직 도착 전이라, 내일(12/11) 입고 6종과 함께 이 목록에서 뺐습니다. 오늘(12/10) 도착한 <b>입고완료 9종</b>은 전량 예약 마감이에요.
     </div>
 
     <div class="searchbar" id="searchbar">
@@ -490,7 +492,7 @@
   <footer>
     표시된 수량은 <b>마지막 정리 시점</b> 기준이며, 선착순 판매로 실제 매장 상황과 다를 수 있습니다.<br>
     입고·픽업 목록: 재고시트 입고날짜 12/8~12/11 예정 기준(21:10 반영) · 입고일 포함 영업일 3일 픽업<br>
-    입고완료 9종: 12/10(목) 도착 / 12/11(금) 입고 6종(압박스타킹 선입고) / 입고지연 18종: 12/14(월) 입고 예정<br>
+    입고완료 9종: 12/10(목) 도착 / 12/11(금) 입고 6종(압박스타킹 선입고) / 입고 일정 변경 품목: 12/14(월) 입고 예정<br>
     수량 기준: 재고시트(12/10·12/9·12/8 입고 잔여) + 현장판매수량 실사 · 12/10 입고분은 현장판매에서 제외 · 마지막 확인 2026년 12월 10일 (목) 21:10</footer>
 </div>
 
