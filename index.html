@@ -326,7 +326,7 @@
     <div class="shop"><span class="dot"></span>소도몰 부산양정점</div>
     <h1><em>입고</em> · <em>현장판매</em></h1>
     <div class="meta">
-      <span class="pill">📅 12/11(금) 기준</span>
+      <span class="pill">📅 12/12(토) 기준</span>
       <span class="pill">🏪 매장 픽업</span>
     </div>
   </header>
@@ -339,7 +339,7 @@
 
   <div class="tabs" role="tablist" aria-label="상품 구분">
     <button class="tab" id="tab-pickup" role="tab" aria-selected="true" aria-controls="panel-pickup">
-      <span class="em">📦</span>입고·픽업 <span class="cnt">56</span>
+      <span class="em">📦</span>입고·픽업 <span class="cnt">41</span>
     </button>
     <button class="tab" id="tab-onsite" role="tab" aria-selected="false" aria-controls="panel-onsite">
       <span class="em">🛒</span>현장판매 <span class="cnt">278</span>
@@ -348,109 +348,75 @@
 
   <!-- ============ 입고 · 픽업 ============ -->
   <section id="panel-pickup" role="tabpanel" aria-labelledby="tab-pickup">
-    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 3일간 매장 픽업</b> · 오늘(12/11)은 <b>12/9 입고분 마지막 픽업일</b></div>
+    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 3일간 매장 픽업</b> · 오늘(12/12)은 <b>12/10 입고분 마지막 픽업일</b> · 오늘 신규 입고는 없습니다</div>
 
     <div class="chips pkchips" id="pk-chips" role="group" aria-label="입고 구분">
-      <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">56</span></button>
-      <button class="chip" type="button" aria-pressed="false" data-f="d11">오늘·선입고<span class="n">6</span></button>
-      <button class="chip" type="button" aria-pressed="false" data-f="plan">12/10 입고<span class="n">8</span></button>
-      <button class="chip" type="button" aria-pressed="false" data-f="done">입고완료<span class="n">9</span></button>
+      <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">41</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="pre">선입고<span class="n">1</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="d11">12/11 입고<span class="n">5</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="d10">12/10 입고<span class="n">17</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="delay">입고지연</button>
-      <button class="chip" type="button" aria-pressed="false" data-f="d9">12/9 입고<span class="n">15</span></button>
     </div>
 
-    <div class="pkzone today" data-zone="d11">
-      <div class="zh"><span class="zt">📦 오늘(12/11 금) 입고</span><span class="zc">5종</span></div>
+    <div class="pkzone pre" data-zone="pre">
+      <div class="zh"><span class="zt">⚡ 선입고</span><span class="zc">1종</span></div>
+      <div class="zs">12/11(금) 도착 · 픽업 <b>12/11(금)~12/14(월)</b></div>
+      <div class="pkgrid">
+                <div class="pkc"><span class="th ph">🧦</span><div class="cb"><span class="nm">이유즈 종아리 압박스타킹 1세트</span><span class="row"><span class="pkb pre">선입고</span><span class="pr">3,990원</span></span></div></div>
+      </div>
+    </div>
+    <div class="pkzone plan" data-zone="d11">
+      <div class="zh"><span class="zt">📦 12/11(금) 입고</span><span class="zc">5종</span></div>
       <div class="zs">픽업 <b>12/11(금)~12/14(월)</b> · <b>품절</b>은 사전 주문분만 픽업</div>
       <div class="pkgrid">
-        <div class="pkc"><span class="th ph">🍬</span><div class="cb"><span class="nm">리얼 흑삼 도라지캔디 1팩</span><span class="row"><span class="pr out">5,900원 · 품절</span></span></div></div>
+                <div class="pkc"><span class="th ph">🍬</span><div class="cb"><span class="nm">리얼 흑삼 도라지캔디 1팩</span><span class="row"><span class="pr out">5,900원 · 품절</span></span></div></div>
         <div class="pkc"><span class="th ph">🍵</span><div class="cb"><span class="nm">국산 볶은 작두콩차 1팩</span><span class="row"><span class="pr out">5,500원 · 품절</span></span></div></div>
-        <div class="pkc"><span class="th ph">🍢</span><div class="cb"><span class="nm">부산물떡과 꼬치어묵 1팩</span><span class="row"><span class="pkb rest">잔여 34개</span><span class="pr">5,900원</span></span></div></div>
+        <div class="pkc"><span class="th ph">🍢</span><div class="cb"><span class="nm">부산물떡과 꼬치어묵 1팩</span><span class="row"><span class="pr">5,900원</span><span class="pkb rest">잔여 34개</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/daepae-samgyeop.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">대패삼겹살 1팩 (1kg · 스페인산)</span><span class="row"><span class="pr out">9,990원 · 품절</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/gonak-miyukguk.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">빼빼곤약 소고기미역국밥 1개 (320g)</span><span class="row"><span class="pr out">3,900원 · 품절</span></span></div></div>
       </div>
     </div>
-
-    <div class="pkzone pre" data-zone="d11">
-      <div class="zh"><span class="zt">⚡ 선입고</span><span class="zc">1종</span></div>
-      <div class="zs">12/11(금) 도착 · 픽업 <b>12/11(금)~12/14(월)</b></div>
+    <div class="pkzone past last" data-zone="d10">
+      <div class="zh"><span class="zt">📦 12/10(목) 입고</span><span class="zc">17종</span><span class="pkb last">오늘 마지막</span></div>
+      <div class="zs">픽업 <b>12/10(목)~12/12(토)</b> · <b>오늘 마지막 픽업</b></div>
       <div class="pkgrid">
-        <div class="pkc"><span class="th ph">🧦</span><div class="cb"><span class="nm">이유즈 종아리 압박스타킹 1세트</span><span class="row"><span class="pkb pre">선입고</span><span class="pr">3,990원</span></span></div></div>
-      </div>
-    </div>
-
-    <div class="pkzone plan" data-zone="plan">
-      <div class="zh"><span class="zt">📦 12/10(목) 입고</span><span class="zc">8종</span></div>
-      <div class="zs">픽업 <b>12/10(목)~12/12(토)</b> · <b>품절</b>은 사전 주문분만 픽업</div>
-      <div class="pkgrid">
-        <div class="pkc"><img class="th" src="thumbs/shinemuscat.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">명실상주 샤인머스켓 1박스</span><span class="row"><span class="pkb today">당일픽업</span><span class="pr">8,900원</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/tomato.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">지리산 대추방울토마토 1박스</span><span class="row"><span class="pkb today">당일픽업</span><span class="pr">7,500원</span></span></div></div>
+                <div class="pkc"><img class="th" src="thumbs/shinemuscat.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">명실상주 샤인머스켓 1박스</span><span class="row"><span class="pkb today">당일픽업</span><span class="pr out">8,900원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/tomato.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">지리산 대추방울토마토 1박스</span><span class="row"><span class="pkb today">당일픽업</span><span class="pr out">7,500원 · 품절</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/sumi-potato.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">수미감자스프</span><span class="row"><span class="pr out">3,300원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/santalucia-pasta.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">산타루치아 토마토홀 1캔</span><span class="row"><span class="pkb rest">잔여 5개</span><span class="pr">2,200원</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/santalucia-pasta.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">산타루치아 스파게티 1팩</span><span class="row"><span class="pkb rest">잔여 3개</span><span class="pr">1,800원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/santalucia-pasta.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">산타루치아 토마토홀 1캔</span><span class="row"><span class="pr">2,200원</span><span class="pkb rest">잔여 5개</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/santalucia-pasta.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">산타루치아 스파게티 1팩</span><span class="row"><span class="pr">1,800원</span><span class="pkb rest">잔여 3개</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/rollcake.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">우유크림 롤케이크 1+1</span><span class="row"><span class="pr out">9,900원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/rollcake.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크림치즈 티라미슈 1+1</span><span class="row"><span class="pr out">9,900원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 블랙사파이어 1개</span><span class="row"><span class="pr out">2,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 감귤 1개</span><span class="row"><span class="pr out">2,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 딸기 1개</span><span class="row"><span class="pr out">2,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/veggie-chip.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크리스피 야채칩 믹스</span><span class="row"><span class="pr out">1,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/truffle-mushroom.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크리스피 트러플 표고버섯 스낵</span><span class="row"><span class="pr out">1,990원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/garaetteok.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">구워먹는 치즈 가래떡 1봉</span><span class="row"><span class="pr out">3,900원 · 품절</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/toks-clenze.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">ABC 48시간 톡스 클렌즈주스 1병</span><span class="row"><span class="pr out">7,900원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/padak-kkochi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">대구맛집 이자카야 파닭꼬치 1세트</span><span class="row"><span class="pkb rest">잔여 2개</span><span class="pr">8,900원</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/padak-kkochi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">대구맛집 이자카야 파닭꼬치 1세트</span><span class="row"><span class="pr">8,900원</span><span class="pkb rest">잔여 2개</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/chonggak-kimchi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">국내산 귀빈정 진국 총각김치</span><span class="row"><span class="pr out">8,900원 · 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/roze-jjimdak.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">the미식 매콤 로제찜닭 1팩</span><span class="row"><span class="pr out">5,900원 · 품절</span></span></div></div>
       </div>
     </div>
-
-    <div class="pkzone done" data-zone="done">
-      <div class="zh"><span class="zt">✅ 12/10(목) 입고완료</span><span class="zc">9종</span></div>
-      <div class="zs">당초 12/11 → <b>12/10 도착</b> · 픽업 <b>12/10(목)~12/12(토)</b></div>
-      <div class="pkgrid">
-        <div class="pkc"><img class="th" src="thumbs/rollcake.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크림치즈 티라미슈 1+1</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">9,900원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/rollcake.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">우유크림 롤케이크 1+1</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">9,900원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 블랙사파이어 1개</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">2,990원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 감귤 1개</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">2,990원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/tanghulu.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">탕후루 딸기 1개</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">2,990원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/veggie-chip.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크리스피 야채칩 믹스</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">1,990원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/truffle-mushroom.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크리스피 트러플 표고버섯 스낵</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">1,990원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/garaetteok.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">구워먹는 치즈 가래떡 1봉</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">3,900원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/roze-jjimdak.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">the미식 매콤 로제찜닭 1팩</span><span class="row"><span class="pkb done">입고완료</span><span class="pr out">5,900원 · 품절</span></span></div></div>
-      </div>
-    </div>
-
     <div class="pkzone delay" data-zone="delay">
-      <div class="zh"><span class="zt">⏳ 입고 일정 변경 → 12/14(월) 도착</span></div>
+      <div class="zh"><span class="zt">⏳ 입고 일정 변경 → 12/14(월) 도착</span><span class="zc">12종</span></div>
       <div class="zs">픽업 <b>12/14(월)~12/16(수)</b> · <b>품절</b>은 사전 주문분만 픽업</div>
       <div class="pkgrid">
-        <div class="pkc"><span class="th ph">🍚</span><div class="cb"><span class="nm">크레잇 즉석밥 1세트 (9개)</span><span class="row"><span class="pkb rest">잔여 3개</span><span class="pr">7,900원</span></span></div></div>
-        <div class="pkc"><span class="th ph">🥞</span><div class="cb"><span class="nm">바른 꿀호떡 1봉 (70g×5개)</span><span class="row"><span class="pkb rest">잔여 1개</span><span class="pr">5,900원</span></span></div></div>
+                <div class="pkc"><span class="th ph">🍚</span><div class="cb"><span class="nm">크레잇 즉석밥 1세트 (9개)</span><span class="row"><span class="pr">7,900원</span><span class="pkb rest">잔여 3개</span></span></div></div>
+        <div class="pkc"><span class="th ph">🥞</span><div class="cb"><span class="nm">바른 꿀호떡 1봉 (70g×5개)</span><span class="row"><span class="pr out">5,900원 · 품절</span></span></div></div>
         <div class="pkc"><span class="th ph">🌭</span><div class="cb"><span class="nm">형부 부대모듬소세지 1팩 (250g)</span><span class="row"><span class="pr out">2,190원 · 품절</span></span></div></div>
         <div class="pkc"><img class="th" src="thumbs/myungjang-kimchi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">명장 김치찌개 &amp; 찜</span><span class="row"><span class="pr out">2,890원 · 품절</span></span></div></div>
         <div class="pkc"><span class="th ph">🍲</span><div class="cb"><span class="nm">칼칼한 얼큰 수제비</span><span class="row"><span class="pr out">4,900원 · 품절</span></span></div></div>
         <div class="pkc grp"><span class="th ph">🥩</span><div class="cb"><span class="nm">한우 육포 2종</span><span class="vs">견과 · 일반</span><span class="row"><span class="pr">1,890원</span></span><span class="opts"><span class="opt">견과 <b>잔여 5개</b></span><span class="opt">일반 <b>잔여 14개</b></span></span></div></div>
-        <div class="pkc grp"><span class="th ph">🌾</span><div class="cb"><span class="nm">그레인온 2종</span><span class="vs">파로 곡물 · 파인애플키위 효소</span><span class="row"><span class="pr">7,900원</span></span><span class="opts"><span class="opt">파로 곡물 <b>잔여 1개</b></span><span class="opt out">파인애플키위 품절</span></span></div></div>
-        <div class="pkc grp"><span class="th ph">🍟</span><div class="cb"><span class="nm">그루비칩 2종</span><span class="vs">핫스파이시 · 나쵸치즈</span><span class="row"><span class="pr out">3,900원 · 2종 모두 품절</span></span></div></div>
+        <div class="pkc grp"><span class="th ph">🌾</span><div class="cb"><span class="nm">그레인온 2종</span><span class="vs">파로 곡물 · 파인애플키위 효소</span><span class="row"><span class="pr out">7,900원 · 품절</span></span><span class="opts"><span class="opt out">파로 곡물 품절</span><span class="opt out">파인애플키위 품절</span></span></div></div>
+        <div class="pkc grp"><span class="th ph">🍟</span><div class="cb"><span class="nm">그루비칩 2종</span><span class="vs">핫스파이시 · 나쵸치즈</span><span class="row"><span class="pr out">3,900원 · 품절</span></span></div></div>
         <div class="pkc"><span class="th ph">🥩</span><div class="cb"><span class="nm">서가앤쿡 목살 스테이크</span><span class="row"><span class="pr out">7,990원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/calf-ring.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">종아리 릴렉스링 1세트 (2개)</span><span class="row"><span class="pkb rest">잔여 1개</span><span class="pr">1,900원</span></span></div></div>
-        <div class="pkc grp"><span class="th ph">🍕</span><div class="cb"><span class="nm">체다링 피자 2종</span><span class="vs">바삭 포테이토 · 딥치즈 불고기</span><span class="row"><span class="pr out">8,900원 · 2종 모두 품절</span></span></div></div>
+        <div class="pkc"><img class="th" src="thumbs/calf-ring.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">종아리 릴렉스링 1세트 (2개)</span><span class="row"><span class="pr">1,900원</span><span class="pkb rest">잔여 1개</span></span></div></div>
+        <div class="pkc grp"><span class="th ph">🍕</span><div class="cb"><span class="nm">체다링 피자 2종</span><span class="vs">바삭 포테이토 · 딥치즈 불고기</span><span class="row"><span class="pr out">8,900원 · 품절</span></span></div></div>
         <div class="pkc grp"><span class="th ph">🥛</span><div class="cb"><span class="nm">밀키요 보틀 요거트 3종</span><span class="vs">블루베리 · 딸기 · 플레인</span><span class="row"><span class="pr">6,900원</span></span><span class="opts"><span class="opt out">블루베리 품절</span><span class="opt">딸기 <b>잔여 6개</b></span><span class="opt out">플레인 품절</span></span></div></div>
       </div>
     </div>
-
-    <div class="pkzone past last" data-zone="d9">
-      <div class="zh"><span class="zt">📦 12/9(수) 입고</span><span class="zc">15종</span><span class="pkb last">오늘 마지막</span></div>
-      <div class="zs">픽업 <b>12/9(수)~12/11(금)</b> · <b>오늘 마지막 픽업</b></div>
-      <div class="pkgrid">
-        <div class="pkc"><img class="th" src="thumbs/bangeo.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">특대방어 세트 500g (김·초장 포함)</span><span class="row"><span class="pkb today">당일픽업</span><span class="pr out">27,900원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/pizza-seolgi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">일성떡집 피자설기 1세트</span><span class="row"><span class="pkb today">당일픽업</span><span class="pr out">8,900원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/gwamegi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">포항 구룡포 과메기 단품 5미(10쪽)</span><span class="row"><span class="pkb today">당일픽업</span><span class="pr out">9,500원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/gwamegi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">포항 구룡포 과메기 야채 풀세트</span><span class="row"><span class="pkb today">당일픽업</span><span class="pr out">15,900원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/pumpkin-sweetpotato.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">전남영암 황금 호박고구마 2kg</span><span class="row"><span class="pkb today">당일픽업</span><span class="pr out">6,500원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/seolhyang-seojungmin.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">서정민 설향딸기</span><span class="row"><span class="pkb today">당일픽업</span><span class="pr out">7,500원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/gamtae.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">일루미엘 감태패드 70매</span><span class="row"><span class="pkb pre">선입고</span><span class="pr out">6,900원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/gamtae.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">일루미엘 감태 크림 50ml</span><span class="row"><span class="pkb pre">선입고</span><span class="pr out">4,500원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/meongtae.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">특제양념 직화구이 낭만먹태 1팩</span><span class="row"><span class="pkb pre">선입고</span><span class="pr">4,300원</span><span class="pkb rest">잔여 4개</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/yogurt-mochi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">요거트 과일모찌 딸기</span><span class="row"><span class="pkb pre">선입고</span><span class="pr out">3,700원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/yogurt-mochi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">요거트 과일모찌 블루베리</span><span class="row"><span class="pkb pre">선입고</span><span class="pr out">3,700원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/yogurt-mochi.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">요거트 과일모찌 망고</span><span class="row"><span class="pkb pre">선입고</span><span class="pr out">3,700원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/milk-gt.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">남양 맛있는 우유 GT 1+1</span><span class="row"><span class="pr out">4,800원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/quattro-cheese.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">드빈치 콰트로 치즈 1팩</span><span class="row"><span class="pr out">3,800원 · 품절</span></span></div></div>
-        <div class="pkc"><img class="th" src="thumbs/olive-oil.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">카르텔베테르 엑스트라버진 올리브오일 1병</span><span class="row"><span class="pr out">17,900원 · 품절</span></span></div></div>
-      </div>
-    </div>
-
 
   </section>
 
@@ -473,8 +439,8 @@
   </section>
 
   <footer>
-    표시 수량은 마지막 정리 시점 기준입니다.<br>
-    마지막 확인 12/11(금) 12:10</footer>
+    표시 수량은 마지막 정리 시점(12/11 12:00) 기준입니다.<br>
+    입고·픽업 확인 12/12(토) 10:00</footer>
 </div>
 
 <script>
@@ -589,8 +555,8 @@ function render(){
     bodyEl.innerHTML = `<div class="empty"><span class="big">🔎</span>검색 결과 없음</div>`;
     return;
   }
-  const PREV10_OPT = {title:'12/10(목) 입고', badge:'어제', prev:true, sub:'12/10 입고 잔여'};
-  const PREV9_OPT = {title:'12/9(수) 입고', badge:'그저께', prev:true, sub:'12/9 입고 잔여'};
+  const PREV10_OPT = {title:'12/10(목) 입고', badge:'그저께', prev:true, sub:'12/10 입고 잔여'};
+  const PREV9_OPT = {title:'12/9(수) 입고', badge:'지난 입고', prev:true, sub:'12/9 입고 잔여'};
   const PREV8_OPT = {title:'12/8(화) 입고', badge:'지난 입고', prev:true, sub:'12/8 입고 잔여'};
   if (cat !== '전체' || t){
     bodyEl.innerHTML = freshSection(prev10, PREV10_OPT) + freshSection(prev9, PREV9_OPT) + freshSection(prev8, PREV8_OPT) + (list.length ? `<div class="list">${list.map(card).join('')}</div>` : '');
