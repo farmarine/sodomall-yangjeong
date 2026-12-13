@@ -3,4 +3,10 @@
 <meta name="robots" content="noindex">
 <style>html,body{margin:0;padding:0;background:#2b2b2e}
 iframe{width:390px;height:844px;border:0;display:block;background:#fff}</style>
-</head><body><iframe src="index.html?r=m2col" title="mobile preview 390x844"></iframe></body></html>
+</head><body>
+<iframe id="f" title="mobile preview 390x844"></iframe>
+<script>
+var v = location.search.slice(1) || String(Date.now());
+document.getElementById('f').src = 'index.html?v=' + encodeURIComponent(v);
+</script>
+</body></html>
