@@ -318,6 +318,36 @@
     padding:3px 8px;font-size:11.5px;font-weight:700;color:var(--ink2);line-height:1.4}
   @media (prefers-color-scheme:dark){ .delaybanner li{background:#2a1a16} }
 
+  /* ---------- 모바일 2열 바둑판 (719px 이하) ---------- */
+  @media (max-width:719px){
+    .wrap{padding:0 12px}
+    .pkzone,.picksec,.freshsec{padding-left:10px;padding-right:10px}
+
+    /* 카드 그리드: 1열 → 2열 */
+    .pkgrid,.grid,.list,.freshlist{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+
+    /* 카드: 사진 위 · 이름/가격 아래 */
+    .pkc,.pkc.grp,.rowcard,.card,.frcard{
+      flex-direction:column;align-items:stretch;gap:6px;
+      padding:7px 7px 9px;border-radius:12px}
+
+    .pkc .th,.rowcard .th,.card .th,.frcard .th{
+      width:100%;height:104px;border-radius:9px;object-fit:cover}
+    .pkc .th.ph,.card .th.ph{height:104px;font-size:26px}
+
+    .pkc .cb,.card .cb,.rowcard .main,.frcard .fmain{gap:2px;padding:0 1px}
+
+    .pkc .nm,.card .nm,.rowcard .nm,.frcard .nm{font-size:13px;line-height:1.32}
+    .pkc .pr,.card .pr,.frcard .pr{font-size:12.5px}
+    .rowcard .pr{font-size:12px}
+
+    /* 현장판매 수량: 오른쪽 배지 → 카드 아래 알약 */
+    .rowcard .qty{align-self:stretch;display:flex;justify-content:center;align-items:baseline;
+      gap:4px;min-width:0;padding:2px 8px;border-radius:999px;margin-top:2px}
+    .rowcard .qty .k{display:inline;font-size:10px;line-height:1.35}
+    .rowcard .qty .v{display:inline;font-size:12.5px;line-height:1.35}
+  }
+
 </style>
 </head>
 <body>
@@ -379,7 +409,7 @@
         <div class="pkc"><img class="th" src="thumbs/w1796230358634.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">서가앤쿡 목살 스테이크</span><span class="row"><span class="pr">7,990원</span></span></div></div>
         <div class="pkc grp"><img class="th" src="thumbs/w1796230712533.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">체다링 피자 2종</span><span class="row"><span class="pr">8,900원</span></span></div></div>
         <div class="pkc grp"><img class="th" src="thumbs/milkio-drinking.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">밀키요 드링킹 요거트 3종</span><span class="row"><span class="pr">3,990원</span></span></div></div>
-        <div class="pkc grp"><span class="th ph">🥛</span><div class="cb"><span class="nm">밀키요 보틀 요거트 3종</span><span class="row"><span class="pr">6,900원</span></span></div></div>
+        <div class="pkc grp"><img class="th" src="thumbs/milkio-bottle.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">밀키요 보틀 요거트 3종</span><span class="row"><span class="pr">6,900원</span></span></div></div>
         <div class="pkc grp"><img class="th" src="thumbs/w1796574576849.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">그레인온 2종</span><span class="row"><span class="pr">7,900원</span></span></div></div>
         <div class="pkc grp"><img class="th" src="thumbs/w1796430672599.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">그루비칩 2종</span><span class="row"><span class="pr">3,900원</span></span></div></div>
         <div class="pkc grp"><img class="th" src="thumbs/sokgo-bear.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">크리스마스 곰돌이 석고방향제</span><span class="row"><span class="pr">5,500원</span></span></div></div>
