@@ -217,6 +217,10 @@
   .pkzone.pre{background:var(--brand-soft);border:1px solid var(--brand-line)}
   .pkzone.delay{background:var(--hot-soft);border:1px solid var(--hot-line)}
   .pkzone.done{background:var(--done-soft);border:2px solid var(--done-line)}
+  .pkzone.pick{background:var(--last-soft);border:2px solid var(--last-line)}
+  .pkzone.pick .zt{color:var(--last)}
+  .pkzone.pick .zc{border-color:var(--last-line);color:var(--last)}
+  .pkzone.pick .pkc{border-color:var(--last-line)}
   .pkzone.plan{background:var(--card2)}
   .pkzone.past{background:var(--card2);padding-bottom:10px}
   .pkzone.past .zt{font-size:14.5px;color:var(--ink2)}
@@ -330,7 +334,7 @@
 
   <div class="tabs" role="tablist" aria-label="상품 구분">
     <button class="tab" id="tab-pickup" role="tab" aria-selected="true" aria-controls="panel-pickup">
-      <span class="em">📦</span>입고·픽업 <span class="cnt">55</span>
+      <span class="em">📦</span>입고·픽업 <span class="cnt">56</span>
     </button>
     <button class="tab" id="tab-onsite" role="tab" aria-selected="false" aria-controls="panel-onsite">
       <span class="em">🛒</span>현장판매 <span class="cnt">170</span>
@@ -339,11 +343,12 @@
 
   <!-- ============ 입고 · 픽업 ============ -->
   <section id="panel-pickup" role="tabpanel" aria-labelledby="tab-pickup">
-    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 3일간 매장 픽업</b> · 오늘(12/16)은 <b>12/16 입고분 첫 픽업일</b></div>
+    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 3일간 매장 픽업</b> · 오늘(12/16)은 <b>12/16 입고분 첫 픽업일</b> · <b>설향딸기는 오늘 당일 픽업</b></div>
 
     <div class="chips pkchips" id="pk-chips" role="group" aria-label="입고 구분">
-      <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">55</span></button>
+      <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">56</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="pre">⚡선입고<span class="n">2</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="pick">🍓당일픽업<span class="n">1</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="today">12/16 입고<span class="n">10</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="d15">12/15 입고<span class="n">13</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="d14">12/14 입고<span class="n">32</span></button>
@@ -357,12 +362,19 @@
       <div class="pkc"><img class="th" src="thumbs/w1796657190601.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">라비엘 히알루론산 수분앰플</span><span class="row"><span class="pr">6,900원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
       </div>
     </div>
+    <div class="pkzone pick" data-zone="pick">
+      <div class="zh"><span class="zt">🍓 오늘 당일 픽업</span><span class="zc">1종</span><span class="pkb pre">12/16(수) 수령</span></div>
+      <div class="zs">오늘 입고되어 <b>오늘 바로 픽업</b> · 주문은 <b>오늘 13:00 마감</b></div>
+      <div class="pkgrid">
+      <div class="pkc"><img class="th" src="thumbs/w1797382476409.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">설향딸기</span><span class="row"><span class="pr">8,900원</span><span class="pkb rest">오늘 픽업 가능</span></span></div></div>
+      </div>
+    </div>
     <div class="pkzone today" data-zone="today">
       <div class="zh"><span class="zt">📦 오늘(12/16) 입고</span><span class="zc">8종</span></div>
       <div class="zs">픽업 <b>12/16(수)~12/18(금)</b></div>
       <div class="pkgrid">
-      <div class="pkc"><img class="th" src="thumbs/w1796429152544.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">국내산 신선 왕란</span><span class="row"><span class="pr">6,800원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
-      <div class="pkc"><img class="th" src="thumbs/w1796429189634.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">국내산 구운계란</span><span class="row"><span class="pr">7,500원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797200511873.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">국내산 신선 왕란</span><span class="row"><span class="pr">6,800원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797200571699.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">국내산 구운계란</span><span class="row"><span class="pr">7,500원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1796765164805.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">순창 고추장 매실장아찌 1팩</span><span class="row"><span class="pr">9,800원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1796852249966.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">니시무라멘 감자고로케</span><span class="row"><span class="pr">5,900원</span><span class="pkb sold">예약마감</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1796749296242.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">만두쏙소세지 2종</span><span class="row"><span class="pr">4,990원</span><span class="pkb sold">예약마감</span></span></div></div>
@@ -435,7 +447,7 @@
 
   <footer>
     현장판매는 12/15 마감 기준입니다.<br>
-    입고·픽업 확인 12/16(수) 03:20</footer>
+    입고·픽업 확인 12/16(수) 11:35</footer>
 </div>
 
 <!-- 2026-12-15 한란님 지시: 고객 화면에 잔여 수량을 표시하지 않는다.
@@ -558,6 +570,6 @@ applyPk();
 
 render();
 </script>
-<!-- build 2026-12-16T03:20 -->
+<!-- build 2026-12-16T11:35 -->
 </body>
 </html>
