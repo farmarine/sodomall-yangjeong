@@ -28,6 +28,7 @@
     --hot:#e8590c; --hot-soft:#fff1e6; --hot-line:#f7c8a8;
     --last:#d6336c; --last-soft:#fff0f5; --last-line:#f3b6c9; --brand-line:#ddcdf2;
     --new:#b45309; --new-soft:#fffaeb; --new-line:#f2dda5;
+    --rest:#6f6a7d; --rest-last:#b8325a;
     --done:#2f7d3a; --done-soft:#eef8f0; --done-line:#cbe6d2;
     --shadow:0 1px 2px rgba(16,18,22,.05),0 8px 24px -18px rgba(16,18,22,.35);
   }
@@ -40,6 +41,7 @@
       --hot:#ff8f5a; --hot-soft:#33211a; --hot-line:#5c3521;
       --last:#ff7ba6; --last-soft:#331c26; --last-line:#5a2a3a; --brand-line:#3d3348;
       --new:#f3c66b; --new-soft:#2a2413; --new-line:#4a3d1c;
+      --rest:#a9a4b8; --rest-last:#ff8fb0;
       --done:#88cf9a; --done-soft:#162b1a; --done-line:#233c28;
       --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 26px -20px rgba(0,0,0,.9);
     }
@@ -165,25 +167,27 @@
   .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
   .chip[aria-pressed="true"] .n{opacity:.85}
 
-  .count{font-size:12.5px;color:var(--muted);font-weight:600;margin:2px 0 12px}
+  .count{font-size:12.5px;color:var(--muted);font-weight:600;margin:2px 0 10px}
   .count b{color:var(--ink2)}
 
-  .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
-  .rowcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;
-    display:flex;align-items:center;gap:10px;min-width:0}
-  .rowcard .main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
-  .rowcard .th{flex:0 0 auto;width:46px;height:46px;border-radius:9px;object-fit:cover;
+  .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px}
+  .rowcard{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:7px 10px;
+    display:flex;align-items:center;gap:9px;min-width:0}
+  .rowcard .main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:1px}
+  .rowcard .th{flex:0 0 auto;width:40px;height:40px;border-radius:8px;object-fit:cover;
     background:var(--card2);border:1px solid var(--line);display:block}
-  @media (min-width:720px){ .rowcard .th{width:50px;height:50px} }
-  .rowcard .nm{font-size:13.5px;font-weight:600;line-height:1.35;letter-spacing:-.01em;
+  @media (min-width:720px){ .rowcard .th{width:44px;height:44px} }
+  .rowcard .nm{font-size:13px;font-weight:600;line-height:1.3;letter-spacing:-.01em;
     word-break:keep-all;overflow-wrap:anywhere}
-  .rowcard .pr{font-size:12.5px;font-weight:700;color:var(--brand-2)}
-  .rowcard .pr.none{color:var(--muted);font-weight:600}
-  .rowcard .qty{flex:0 0 auto;align-self:center;white-space:nowrap;display:inline-flex;
-    align-items:baseline;gap:2px;background:var(--brand-soft);border:1px solid var(--brand-line);
-    border-radius:10px;padding:5px 9px;font-size:11.5px;font-weight:700;color:var(--brand-2);line-height:1.2}
-  .rowcard .qty b{font-size:14.5px;font-weight:900;letter-spacing:-.01em}
-  .rowcard .qty.last{background:var(--last-soft);border-color:var(--last-line);color:var(--last)}
+  .rowcard .pr{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 5px;
+    font-size:12.5px;font-weight:700;line-height:1.3;color:var(--brand-2)}
+  .rowcard .pr.none{font-weight:600}
+  .rowcard .rest{font-size:11.5px;font-weight:600;letter-spacing:-.01em;
+    white-space:nowrap;color:var(--rest)}
+  .rowcard .rest .sep{color:var(--rest);opacity:.55;font-weight:400}
+  .rowcard .rest b{font-weight:800;color:var(--ink2)}
+  .rowcard .rest.last{color:var(--rest-last)}
+  .rowcard .rest.last b{color:inherit;font-weight:700}
 
   /* ---------- 당일·전일 입고 현장판매 (상단 별도 그룹) ---------- */
   .freshsec{background:var(--new-soft);border:1px solid var(--new-line);border-radius:16px;
@@ -288,7 +292,7 @@
   @media (min-width:560px){ .pkchips{display:flex;flex-wrap:wrap} }
   @media (min-width:720px){ .pkgrid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:9px} }
 
-  .cathead{display:flex;align-items:center;gap:8px;margin:22px 0 9px;font-size:14.5px;font-weight:800}
+  .cathead{display:flex;align-items:center;gap:8px;margin:17px 0 7px;font-size:14px;font-weight:800}
   .cathead .line{flex:1;height:1px;background:var(--line)}
   .cathead .num{font-size:12px;font-weight:700;color:var(--muted)}
 
@@ -450,7 +454,8 @@
     입고·픽업 확인 12/18(금) 12:30</footer>
 </div>
 
-<!-- 2026-12-18 한란님 지시: 현장판매 탭에는 항상 잔여 수량('N개 남음')을 표시한다.
+<!-- 2026-12-18 한란님 지시: 현장판매 탭에는 항상 잔여 수량을 표시하되, 오른쪽 배지 대신
+     가격 줄에 '3,290원 · 잔여 10개'처럼 담백하게 붙인다(1개만 강조색).
      입고·픽업 탭은 기존대로 잔여 수량 숫자 없이 '예약마감'·'현장구매 가능'만 표시한다.
      현장판매 DATA 출처: '부산양정점 재고파악' 시트 › '건들지마시오' 탭(2026-12-17 마감 기준).
      잔여 수량 0(완판) 품목은 제외한다. -->
@@ -513,15 +518,14 @@ function card(it, showCat){
     : '';
   const ct = (showCat && CATCLS[it.cat])
     ? `<span class="ctag ${CATCLS[it.cat]}">${esc(it.cat)}</span>` : '';
-  const qt = (typeof it.qty === 'number')
-    ? `<span class="qty${it.qty === 1 ? ' last' : ''}" aria-label="잔여 ${it.qty}개"><b>${it.qty}</b>개 남음</span>` : '';
+  const rest = (typeof it.qty === 'number')
+    ? `<span class="rest${it.qty === 1 ? ' last' : ''}" aria-label="잔여 ${it.qty}개">${it.price ? '<span class="sep">·</span>' : ''}잔여 <b>${it.qty}</b>개</span>` : '';
   return `<div class="rowcard">
     ${th}
     <div class="main">
       <span class="nm">${esc(it.name)}${ct}</span>
-      ${it.price ? `<span class="pr">${fmt(it.price)}</span>` : ''}
+      ${(it.price || rest) ? `<span class="pr${it.price ? '' : ' none'}">${it.price ? fmt(it.price) : ''}${rest}</span>` : ''}
     </div>
-    ${qt}
   </div>`;
 }
 
