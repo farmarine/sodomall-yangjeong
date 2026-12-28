@@ -25,7 +25,7 @@
     --ink:#1b1d21; --ink2:#4b5058; --muted:#8b919b;
     --line:#e7e9ed; --brand:#6b3fa0; --brand-2:#4c2a78;
     --brand-soft:#f3edfb; --accent:#ffd23f; --accent-soft:#fff7d6;
-    --hot:#e8590c; --hot-soft:#fff1e6; --hot-line:#f7c8a8;
+    --hot:#b83d0b; --hot-soft:#fff1e6; --hot-line:#f7c8a8;
     --last:#d6336c; --last-soft:#fff0f5; --last-line:#f3b6c9; --brand-line:#ddcdf2;
     --new:#b45309; --new-soft:#fffaeb; --new-line:#f2dda5;
     --rest:#6f6a7d; --rest-last:#b8325a;
@@ -55,26 +55,21 @@
   }
   .wrap{max-width:1040px;margin:0 auto;padding:0 16px}
 
-  /* ---------- header ---------- */
-  header{padding:20px 0 12px}
-  .shop{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:var(--brand);letter-spacing:.02em}
-  .shop .dot{width:6px;height:6px;border-radius:50%;background:var(--brand)}
-  h1{margin:6px 0 8px;font-size:23px;line-height:1.25;letter-spacing:-.02em;font-weight:800}
-  h1 em{font-style:normal;color:var(--brand)}
-  .meta{display:flex;flex-wrap:wrap;gap:6px}
-  .pill{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;
-    background:var(--card);border:1px solid var(--line);font-size:12.5px;color:var(--ink2);font-weight:600}
+  /* ---------- header (간결 1줄) ---------- */
+  header{padding:12px 0 4px;display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 8px}
+  h1{margin:0;font-size:20px;line-height:1.25;letter-spacing:-.02em;font-weight:800;color:var(--brand)}
+  .asof{font-size:12px;font-weight:700;color:var(--ink2);letter-spacing:-.01em;white-space:nowrap}
 
   /* ---------- tabs ---------- */
-  .tabs{position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 0 10px;
-    display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .tabs{position:sticky;top:0;z-index:20;background:var(--bg);padding:7px 0 7px;
+    display:grid;grid-template-columns:1fr 1fr;gap:7px}
   .tab{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink2);
-    border-radius:14px;padding:12px 8px;font-size:14px;font-weight:700;font-family:inherit;
+    border-radius:12px;padding:9px 8px;font-size:13.5px;font-weight:700;font-family:inherit;
     display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;transition:.15s}
-  .tab .em{font-size:16px}
+  .tab .em{font-size:15px}
   .tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff;
     box-shadow:0 6px 18px -12px rgba(107,63,160,.9)}
-  .tab .cnt{font-weight:700;font-size:12px;padding:1px 6px;border-radius:999px;
+  .tab .cnt{font-weight:700;font-size:11.5px;padding:1px 6px;border-radius:999px;
     background:rgba(0,0,0,.06);color:inherit;opacity:.8}
   .tab[aria-selected="true"] .cnt{background:rgba(255,255,255,.22);opacity:1}
 
@@ -84,6 +79,8 @@
   .notice b{color:var(--brand-2);font-weight:800}
   @media (prefers-color-scheme: dark){ .notice b{color:var(--brand-2)} }
   .notice .big{display:block;font-size:13.5px;font-weight:800;color:var(--ink);margin-bottom:2px}
+  /* 입고·픽업 탭: 1줄 회색 캡션 (기존 보라 안내 박스 대체) */
+  .pickcap{margin:7px 0 0;font-size:12px;font-weight:600;line-height:1.4;color:var(--ink2);letter-spacing:-.01em}
 
 
   /* ---------- 당일픽업 · 선입고 상단 그룹 ---------- */
@@ -217,11 +214,10 @@
   @media (min-width:720px){ .freshlist{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px} }
 
   /* ---------- 입고 탭: 3구역 컴팩트 ---------- */
-  .pkchips{margin:12px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;overflow:visible;padding-bottom:4px}
-  .pkchips .chip{padding:9px 4px;font-size:12.5px;justify-content:center;min-width:0;text-align:center}
-  .pkchips .chip{padding:8px 11px;font-size:12.5px}
-  .pkchips .chip .n{font-size:11.5px;margin-left:2px}
-  .pkzone{border-radius:16px;padding:11px 11px 12px;border:1px solid var(--line);background:var(--card);margin:12px 0 0}
+  .pkchips{margin:6px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;overflow:visible;padding-bottom:0}
+  .pkchips .chip{padding:7px 2px;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:3px;min-width:0;text-align:center;white-space:nowrap}
+  .pkchips .chip .n{font-size:11px;margin-left:0;opacity:.8}
+  .pkzone{border-radius:14px;padding:8px 9px 9px;border:1px solid var(--line);background:var(--card);margin:8px 0 0}
   .pkzone.today{background:var(--last-soft);border:2px solid var(--last-line)}
   .pkzone.pre{background:var(--brand-soft);border:1px solid var(--brand-line)}
   .pkzone.delay{background:var(--hot-soft);border:1px solid var(--hot-line)}
@@ -239,30 +235,30 @@
   .pkzone.past.last{border:1px dashed var(--last-line)}
   .pkzone.past.last .zt{color:var(--last)}
   .pkzone.past.last .zc{border-color:var(--last-line);color:var(--last)}
-  .pkzone .zh{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
-  .pkzone .zt{font-size:15.5px;font-weight:800;letter-spacing:-.01em}
+  .pkzone .zh{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+  .pkzone .zt{font-size:15px;font-weight:800;letter-spacing:-.01em}
   .pkzone.today .zt{color:var(--last)}
   .pkzone.pre .zt{color:var(--brand-2)}
   .pkzone.delay .zt{color:var(--hot)}
   .pkzone.done .zt{color:var(--done)}
-  .pkzone .zc{font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
+  .pkzone .zc{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
   .pkzone.today .zc{border-color:var(--last-line);color:var(--last)}
   .pkzone.delay .zc{border-color:var(--hot-line);color:var(--hot)}
   .pkzone.done .zc{border-color:var(--done-line);color:var(--done)}
   .pkzone .zs{font-size:12px;color:var(--ink2);font-weight:600;line-height:1.5;margin:4px 0 9px}
   .pkzone .zs b{color:var(--ink);font-weight:800}
-  .pkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:7px}
-  .pkc{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;min-width:0}
+  .pkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:5px}
+  .pkc{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:6px 9px;min-width:0}
   .pkzone.today .pkc{border-color:var(--last-line)}
   .pkzone.pre .pkc{border-color:var(--brand-line)}
   .pkzone.delay .pkc{border-color:var(--hot-line)}
   .pkzone.done .pkc{border-color:var(--done-line)}
   .pkc .th{flex:0 0 auto;width:48px;height:48px;border-radius:9px;object-fit:cover;background:var(--card2);border:1px solid var(--line);display:block}
   .pkc .th.ph{display:flex;align-items:center;justify-content:center;font-size:19px;opacity:.5}
-  .pkc .cb{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1 1 auto}
+  .pkc .cb{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 auto}
   .pkc .nm{font-size:13.5px;font-weight:600;line-height:1.3;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere}
   .pkc .row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-  .pkc .pr{font-size:12.5px;font-weight:800;color:var(--brand-2)}
+  .pkc .pr{font-size:13px;font-weight:800;color:var(--brand-2)}
   .pkc .pr.out{color:var(--muted);font-weight:700}
   .pkc.grp{align-items:flex-start}
   .pkc .vs{font-size:11px;color:var(--ink2);font-weight:700;line-height:1.35;letter-spacing:-.01em}
@@ -272,24 +268,24 @@
   .pkc .opt b{font-weight:800;color:#2f7d3a}
   .pkc .opt.out{color:var(--muted);background:transparent;border-style:dashed}
   @media (prefers-color-scheme:dark){ .pkc .opt b{color:#88cf9a} }
-  .pkb{font-size:10.5px;font-weight:800;letter-spacing:-.01em;padding:1.5px 6px;border-radius:5px;border:1px solid transparent;white-space:nowrap;line-height:1.45}
+  .pkb{font-size:11px;font-weight:800;letter-spacing:-.01em;padding:2px 7px;border-radius:5px;border:1px solid transparent;white-space:nowrap;line-height:1.35}
   .pkb.today{background:var(--last-soft);border-color:var(--last-line);color:var(--last)}
   .pkb.pre{background:#efeafb;border-color:#e0d5f7;color:#5b34a8}
-  .pkb.delay{background:var(--hot-soft);border-color:var(--hot-line);color:var(--hot)}
+  .pkb.delay{background:#c2410c;border-color:#c2410c;color:#fff}
   .pkb.done{background:var(--done);border-color:var(--done);color:#fff}
-  .pkb.rest{background:#eaf6ea;border-color:#d5ecda;color:#2f7d3a}
+  .pkb.rest{background:#dcf2e1;border-color:#a9d8b4;color:#14652a}
   .pkb.plan{background:var(--new-soft);border-color:var(--new-line);color:var(--new)}
   .pkb.last{background:var(--last);border-color:var(--last);color:#fff;font-size:11px;padding:2px 7px}
   @media (prefers-color-scheme:dark){
     .pkb.today{background:#331c26;border-color:#5a2a3a;color:#ff7ba6}
     .pkb.pre{background:#241c38;border-color:#352a4d;color:#b9a2ee}
-    .pkb.delay{background:#33211a;border-color:#5c3521;color:#ff8f5a}
+    .pkb.delay{background:#c2410c;border-color:#c2410c;color:#fff}
     .pkb.done{background:var(--done);border-color:var(--done);color:#12241a}
-    .pkb.rest{background:#162b1a;border-color:#233c28;color:#88cf9a}
+    .pkb.rest{background:#16351f;border-color:#2a5a36;color:#9be3ad}
     .pkb.plan{background:#2a2413;border-color:#4a3d1c;color:#f3c66b}
     .pkb.last{background:#ff7ba6;border-color:#ff7ba6;color:#2a121a}
   }
-  @media (min-width:560px){ .pkchips{display:flex;flex-wrap:wrap} }
+  @media (min-width:560px){ .pkchips{grid-template-columns:repeat(4,minmax(0,132px));gap:6px} }
   @media (min-width:720px){ .pkgrid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:9px} }
 
   .cathead{display:flex;align-items:center;gap:8px;margin:17px 0 7px;font-size:14px;font-weight:800}
@@ -305,17 +301,20 @@
   .hidden{display:none !important}
 
   @media (min-width:720px){
-    h1{font-size:27px}
-    header{padding:28px 0 14px}
+    h1{font-size:23px}
+    header{padding:16px 0 8px}
+    .asof{font-size:13px}
     .tabs{gap:10px}
-    .tab{padding:14px;font-size:15px}
+    .tab{padding:11px 14px;font-size:14.5px}
+    .pickcap{font-size:12.5px}
+    .pkzone{padding:10px 12px 11px;margin-top:10px}
     .grid{grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:10px}
     .list{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
   }
   /* ---------- 입고지연 공지 배너 (모바일 한 줄) ---------- */
   .delaybanner{background:var(--hot-soft);border:1.5px solid var(--hot-line);border-radius:999px;
-    padding:6px 11px;margin:9px 0 0;display:flex;align-items:center;justify-content:center;gap:4px;
-    font-size:12.5px;line-height:1.3;font-weight:800;color:var(--hot);letter-spacing:-.02em;
+    padding:5px 10px;margin:5px 0 0;display:flex;align-items:center;justify-content:center;gap:4px;
+    font-size:12px;line-height:1.3;font-weight:800;color:var(--hot);letter-spacing:-.02em;
     white-space:nowrap;overflow:hidden}
   .delaybanner .dbt{display:inline-flex;align-items:center;gap:4px;min-width:0;
     overflow:hidden;text-overflow:ellipsis}
@@ -324,7 +323,8 @@
   @media (min-width:720px){ .delaybanner{font-size:13.5px;padding:7px 14px} }
   .pkzone.pre{border:2px solid var(--brand);box-shadow:0 10px 24px -20px rgba(107,63,160,.9)}
   .pkzone.pre .zt{font-size:17px}
-  .pkb.sold{background:var(--card2);border-color:var(--line);color:var(--muted);font-weight:800}
+  .pkb.sold{background:#e9ecf0;border-color:#c3c9d2;color:#343a43;font-weight:800}
+  @media (prefers-color-scheme:dark){ .pkb.sold{background:#333842;border-color:#4a515d;color:#e3e7ed} }
   .pkb.out{background:#fdeaea;border-color:#f3bfbf;color:#c92a2a;font-weight:800}
   @media (prefers-color-scheme:dark){ .pkb.out{background:#3a1c1c;border-color:#5b2828;color:#ff9a9a} }
   .pkzone .zs b{color:var(--ink)}
@@ -333,16 +333,12 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="shop"><span class="dot"></span>소도몰 부산양정점</div>
-    <h1><em>입고</em> · <em>현장판매</em></h1>
-    <div class="meta">
-      <span class="pill">📅 12/28(월) 기준</span>
-      <span class="pill">🏪 매장 픽업</span>
-    </div>
+    <h1>소도몰 부산양정점</h1>
+    <span class="asof">12/28(월) 기준</span>
   </header>
 
   <section class="delaybanner" aria-label="입고 일정 변경 안내" title="훈제오리·생소시지·라차칫솔·건조기시트·바다장어 (12/28→12/29)">
-    <span class="dbt"><span>⏳</span>입고지연 · 오리·소시지·칫솔·건조시트·장어 (12/28→29)</span>
+    <span class="dbt"><span>⏳</span>지연(12/28→29) · 오리·소시지·칫솔·건조시트·장어</span>
   </section>
 
   <div class="tabs" role="tablist" aria-label="상품 구분">
@@ -356,25 +352,23 @@
 
   <!-- ============ 입고 · 픽업 ============ -->
   <section id="panel-pickup" role="tabpanel" aria-labelledby="tab-pickup">
-    <div class="notice" style="margin:14px 0 0"><b>입고일 포함 3일간 매장 픽업</b> · 12/28(월) 입고분은 <b>12/30(수) 마지막 픽업일</b></div>
+    <div class="pickcap">입고일 포함 3일 픽업 · 12/28분은 12/30 마감</div>
 
     <div class="chips pkchips" id="pk-chips" role="group" aria-label="입고 구분">
       <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">12</span></button>
-      <button class="chip" type="button" aria-pressed="false" data-f="pick">🍕당일픽업<span class="n">1</span></button>
-      <button class="chip" type="button" aria-pressed="false" data-f="delay">⏳입고지연<span class="n">5</span></button>
-    <button class="chip" type="button" aria-pressed="false" data-f="d28">12/28 입고<span class="n">6</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="pick">당일<span class="n">1</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="delay">지연<span class="n">5</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="d28">입고<span class="n">6</span></button>
     </div>
 
     <div class="pkzone pick" data-zone="pick">
       <div class="zh"><span class="zt">🍕 오늘 당일 픽업</span><span class="zc">1종</span><span class="pkb pre">12/28(월) 수령</span></div>
-      <div class="zs">신선 상품 · 오늘 입고되어 <b>오늘 바로 픽업</b></div>
       <div class="pkgrid">
       <div class="pkc"><img class="th" src="thumbs/w1798160602183.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">영암 명품 세나 꿀고구마 2kg</span><span class="row"><span class="pr">6,500원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
       </div>
     </div>
     <div class="pkzone delay" data-zone="delay">
-      <div class="zh"><span class="zt">⏳ 입고 지연 (12/28→12/29)</span><span class="zc">5종</span></div>
-      <div class="zs">업체 사정으로 입고일이 변경됐어요 · 주문하신 분은 <b>12/29(화)</b>부터 픽업</div>
+      <div class="zh"><span class="zt">⏳ 입고 지연 · 12/29(화)</span><span class="zc">5종</span></div>
       <div class="pkgrid">
       <div class="pkc"><img class="th" src="thumbs/w1797785121670.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">흑마늘 훈제오리 1팩</span><span class="row"><span class="pr">6,500원</span><span class="pkb delay">12/29(화) 입고</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1797785321471.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">생소시지 갈비맛 240g</span><span class="row"><span class="pr">4,990원</span><span class="pkb delay">12/29(화) 입고</span></span></div></div>
@@ -385,7 +379,6 @@
     </div>
     <div class="pkzone today" data-zone="d28">
       <div class="zh"><span class="zt">📦 12/28(월) 입고</span><span class="zc">6종</span></div>
-      <div class="zs">픽업 <b>12/28(월)~12/30(수)</b></div>
       <div class="pkgrid">
       <div class="pkc"><img class="th" src="thumbs/ugg-slippers.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">포근 어그 털실내화 3번 (255~260)</span><span class="row"><span class="pr">7,900원</span><span class="pkb sold">예약마감</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1797818255411.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">기코아티크 가위·집게 (가위)</span><span class="row"><span class="pr">4,900원</span><span class="pkb sold">예약마감</span></span></div></div>
@@ -397,6 +390,7 @@
     </div>
 
   </section>
+
   <!-- ============ 현장판매 ============ -->
   <section id="panel-onsite" role="tabpanel" aria-labelledby="tab-onsite" class="hidden">
     <div class="notice">
@@ -546,6 +540,6 @@ applyPk();
 
 render();
 </script>
-<!-- build 2026-12-28T11:00 -->
+<!-- build 2026-12-28T11:20 -->
 </body>
 </html>
