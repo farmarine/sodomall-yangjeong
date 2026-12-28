@@ -214,9 +214,9 @@
   @media (min-width:720px){ .freshlist{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px} }
 
   /* ---------- 입고 탭: 3구역 컴팩트 ---------- */
-  .pkchips{margin:6px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;overflow:visible;padding-bottom:0}
-  .pkchips .chip{padding:7px 2px;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:3px;min-width:0;text-align:center;white-space:nowrap}
-  .pkchips .chip .n{font-size:11px;margin-left:0;opacity:.8}
+  .pkchips{margin:6px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;overflow:visible;padding-bottom:0}
+  .pkchips .chip{padding:7px 1px;font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:2px;min-width:0;text-align:center;white-space:nowrap;letter-spacing:-.02em}
+  .pkchips .chip .n{font-size:10.5px;margin-left:0;opacity:.8}
   .pkzone{border-radius:14px;padding:8px 9px 9px;border:1px solid var(--line);background:var(--card);margin:8px 0 0}
   .pkzone.today{background:var(--last-soft);border:2px solid var(--last-line)}
   .pkzone.pre{background:var(--brand-soft);border:1px solid var(--brand-line)}
@@ -285,7 +285,7 @@
     .pkb.plan{background:#2a2413;border-color:#4a3d1c;color:#f3c66b}
     .pkb.last{background:#ff7ba6;border-color:#ff7ba6;color:#2a121a}
   }
-  @media (min-width:560px){ .pkchips{grid-template-columns:repeat(4,minmax(0,132px));gap:6px} }
+  @media (min-width:560px){ .pkchips{grid-template-columns:repeat(5,minmax(0,116px));gap:6px} }
   @media (min-width:720px){ .pkgrid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:9px} }
 
   .cathead{display:flex;align-items:center;gap:8px;margin:17px 0 7px;font-size:14px;font-weight:800}
@@ -334,7 +334,7 @@
 <div class="wrap">
   <header>
     <h1>소도몰 부산양정점</h1>
-    <span class="asof">12/28(월) 기준</span>
+    <span class="asof">12/29(화) 기준</span>
   </header>
 
   <section class="delaybanner" aria-label="입고 일정 변경 안내" title="훈제오리·생소시지·라차칫솔·건조기시트·바다장어 (12/28→12/29)">
@@ -343,7 +343,7 @@
 
   <div class="tabs" role="tablist" aria-label="상품 구분">
     <button class="tab" id="tab-pickup" role="tab" aria-selected="true" aria-controls="panel-pickup">
-      <span class="em">📦</span>입고·픽업 <span class="cnt">12</span>
+      <span class="em">📦</span>입고·픽업 <span class="cnt">28</span>
     </button>
     <button class="tab" id="tab-onsite" role="tab" aria-selected="false" aria-controls="panel-onsite">
       <span class="em">🛒</span>현장판매 <span class="cnt">240</span>
@@ -352,40 +352,67 @@
 
   <!-- ============ 입고 · 픽업 ============ -->
   <section id="panel-pickup" role="tabpanel" aria-labelledby="tab-pickup">
-    <div class="pickcap">입고일 포함 3일 픽업 · 12/28분은 12/30 마감</div>
+    <div class="pickcap">입고일 포함 3일 픽업 · 12/29분은 12/31 마감</div>
 
     <div class="chips pkchips" id="pk-chips" role="group" aria-label="입고 구분">
-      <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">12</span></button>
-      <button class="chip" type="button" aria-pressed="false" data-f="pick">당일<span class="n">1</span></button>
+      <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">28</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="pre">선입고<span class="n">4</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="pick">당일<span class="n">11</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="delay">지연<span class="n">5</span></button>
-      <button class="chip" type="button" aria-pressed="false" data-f="d28">입고<span class="n">6</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="in">입고<span class="n">8</span></button>
     </div>
 
-    <div class="pkzone pick" data-zone="pick">
-      <div class="zh"><span class="zt">🍕 오늘 당일 픽업</span><span class="zc">1종</span><span class="pkb pre">12/28(월) 수령</span></div>
+    <div class="pkzone pre" data-zone="pre">
+      <div class="zh"><span class="zt">⚡ 선입고</span><span class="zc">4종</span><span class="pkb pre">12/29(화) 입고</span></div>
       <div class="pkgrid">
-      <div class="pkc"><img class="th" src="thumbs/w1798160602183.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">영암 명품 세나 꿀고구마 2kg</span><span class="row"><span class="pr">6,500원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797986663029.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">몽키통통 대용량 120g</span><span class="row"><span class="pr">1,590원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797893472664.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">정성온 청국장 400g</span><span class="row"><span class="pr">3,500원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797893826783.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">슈퍼푸드 혼합21곡 2kg</span><span class="row"><span class="pr">4,290원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797893978498.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">에스프레소 커피캔디</span><span class="row"><span class="pr">7,960원</span><span class="pkb sold">예약마감</span></span></div></div>
+      </div>
+    </div>
+    <div class="pkzone pick" data-zone="pick">
+      <div class="zh"><span class="zt">🍕 오늘 당일 픽업</span><span class="zc">11종</span><span class="pkb pre">12/29(화) 수령</span></div>
+      <div class="pkgrid">
+      <div class="pkc"><img class="th" src="thumbs/w1798442169377.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">칠레산 16mm 블루베리 1팩</span><span class="row"><span class="pr">4,900원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1798441959791.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">스위티오 골드 파인애플 1통</span><span class="row"><span class="pr">3,900원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1798439000656.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">미국산 큐티스 만다린 1팩</span><span class="row"><span class="pr">7,900원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1798116868288.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">서해 물총조개 (500g)</span><span class="row"><span class="pr">4,500원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1798116868288.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">부산 갈미조개 (1kg)</span><span class="row"><span class="pr">6,900원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1798116868288.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">참가리비 (1kg)</span><span class="row"><span class="pr">9,500원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1798116957310.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">통영 해삼 (200g)</span><span class="row"><span class="pr">5,500원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1798116957310.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">완도 전복 (5미)</span><span class="row"><span class="pr">7,900원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1798116957310.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">완도 돌문어 (500g)</span><span class="row"><span class="pr">14,900원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1798117023810.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">국내산 신선 왕란 (30구)</span><span class="row"><span class="pr">6,800원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1798117045963.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">국내산 구운계란 (30구)</span><span class="row"><span class="pr">7,500원</span><span class="pkb sold">예약마감</span></span></div></div>
       </div>
     </div>
     <div class="pkzone delay" data-zone="delay">
-      <div class="zh"><span class="zt">⏳ 입고 지연 · 12/29(화)</span><span class="zc">5종</span></div>
+      <div class="zh"><span class="zt">⏳ 입고 지연</span><span class="zc">5종</span><span class="pkb delay">12/29(화) 입고</span></div>
       <div class="pkgrid">
-      <div class="pkc"><img class="th" src="thumbs/w1797785121670.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">흑마늘 훈제오리 1팩</span><span class="row"><span class="pr">6,500원</span><span class="pkb delay">12/29(화) 입고</span></span></div></div>
-      <div class="pkc"><img class="th" src="thumbs/w1797785321471.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">생소시지 갈비맛 240g</span><span class="row"><span class="pr">4,990원</span><span class="pkb delay">12/29(화) 입고</span></span></div></div>
-      <div class="pkc"><img class="th" src="thumbs/w1797605404692.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">이중미세모 칫솔세트</span><span class="row"><span class="pr">8,900원</span><span class="pkb delay">12/29(화) 입고</span></span></div></div>
-      <div class="pkc"><img class="th" src="thumbs/w1797605084629.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">무로 건조기시트</span><span class="row"><span class="pr">5,900원</span><span class="pkb delay">12/29(화) 입고</span></span></div></div>
-      <div class="pkc"><img class="th" src="thumbs/w1797605258073.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">통영 통큰 바다장어</span><span class="row"><span class="pr">5,900원</span><span class="pkb delay">12/29(화) 입고</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797785121670.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">흑마늘 훈제오리 1팩</span><span class="row"><span class="pr">6,500원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797785321471.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">생소시지 갈비맛 240g</span><span class="row"><span class="pr">4,990원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797605404692.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">이중미세모 칫솔세트</span><span class="row"><span class="pr">8,900원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797605084629.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">무로 건조기시트</span><span class="row"><span class="pr">5,900원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797605258073.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">통영 통큰 바다장어</span><span class="row"><span class="pr">5,900원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
       </div>
     </div>
-    <div class="pkzone today" data-zone="d28">
-      <div class="zh"><span class="zt">📦 12/28(월) 입고</span><span class="zc">6종</span></div>
+    <div class="pkzone today" data-zone="d29">
+      <div class="zh"><span class="zt">📦 오늘(12/29) 입고</span><span class="zc">1종</span></div>
       <div class="pkgrid">
-      <div class="pkc"><img class="th" src="thumbs/ugg-slippers.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">포근 어그 털실내화 3번 (255~260)</span><span class="row"><span class="pr">7,900원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/w1797894165083.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">구동명 근육 관절 패치</span><span class="row"><span class="pr">7,900원</span><span class="pkb sold">예약마감</span></span></div></div>
+      </div>
+    </div>
+    <div class="pkzone past" data-zone="d28">
+      <div class="zh"><span class="zt">📦 12/28(월) 입고</span><span class="zc">7종</span></div>
+      <div class="pkgrid">
+      <div class="pkc"><img class="th" src="thumbs/w1798160602183.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">영암 명품 세나 꿀고구마 2kg</span><span class="row"><span class="pr">6,500원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1797818255411.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">기코아티크 가위·집게 (가위)</span><span class="row"><span class="pr">4,900원</span><span class="pkb sold">예약마감</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1797818255411.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">기코아티크 가위·집게 (집게)</span><span class="row"><span class="pr">5,500원</span><span class="pkb sold">예약마감</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1797784721594.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">일비아 에어밤 탈취제 파우더리린넨</span><span class="row"><span class="pr">7,500원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1797784721594.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">일비아 에어밤 탈취제 러블리베리</span><span class="row"><span class="pr">7,500원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1797566536804.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">옛날 삼겹살 구이용</span><span class="row"><span class="pr">9,800원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc"><img class="th" src="thumbs/ugg-slippers.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">포근 어그 털실내화 3번 (255~260)</span><span class="row"><span class="pr">7,900원</span><span class="pkb sold">예약마감</span></span></div></div>
       </div>
     </div>
 
@@ -395,7 +422,7 @@
   <section id="panel-onsite" role="tabpanel" aria-labelledby="tab-onsite" class="hidden">
     <div class="notice">
       <span class="big">매장 방문 선착순 · 예약불가</span>
-      현장에서 바로 구매할 수 있는 상품입니다. <b>12/28 입고 상품은 입고 · 픽업</b> 탭에서 확인하세요.
+      현장에서 바로 구매할 수 있는 상품입니다. <b>12/29 입고 상품은 입고 · 픽업</b> 탭에서 확인하세요.
     </div>
 
     <div class="searchbar" id="searchbar">
@@ -411,7 +438,7 @@
 
   <footer>
     현장판매는 12/24 20:30 건들지마시오 기준입니다.<br>
-    입고·픽업 확인 12/28(월) 11:00</footer>
+    입고·픽업 확인 12/29(화) 08:20</footer>
 </div>
 
 <!-- 2026-12-18 한란님 지시: 현장판매 탭에는 항상 잔여 수량을 표시하되, 오른쪽 배지 대신
@@ -525,10 +552,12 @@ document.getElementById('clear').addEventListener('click', () => {
 
 /* ---------- pickup filter ---------- */
 const pkChips = document.getElementById('pk-chips');
+const PKF = {all: null, pre: ['pre'], pick: ['pick'], delay: ['delay'], 'in': ['d29', 'd28']};
 let pkFilter = 'all';
 function applyPk(){
+  const zones = PKF[pkFilter];
   document.querySelectorAll('#panel-pickup [data-zone]').forEach(el => {
-    el.classList.toggle('hidden', pkFilter !== 'all' && el.dataset.zone !== pkFilter);
+    el.classList.toggle('hidden', !!zones && !zones.includes(el.dataset.zone));
   });
   [...pkChips.children].forEach(b => b.setAttribute('aria-pressed', b.dataset.f === pkFilter));
 }
@@ -540,6 +569,6 @@ applyPk();
 
 render();
 </script>
-<!-- build 2026-12-28T11:20 -->
+<!-- build 2026-12-29T08:20 -->
 </body>
 </html>
