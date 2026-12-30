@@ -276,6 +276,7 @@
   .pkb.rest{background:#dcf2e1;border-color:#a9d8b4;color:#14652a}
   .pkb.plan{background:var(--new-soft);border-color:var(--new-line);color:var(--new)}
   .pkb.last{background:var(--last);border-color:var(--last);color:#fff;font-size:11px;padding:2px 7px}
+  .pkb.cold{background:#e1f1fb;border-color:#b5d9f0;color:#0f5a78;font-weight:800}
   @media (prefers-color-scheme:dark){
     .pkb.today{background:#331c26;border-color:#5a2a3a;color:#ff7ba6}
     .pkb.pre{background:#241c38;border-color:#352a4d;color:#b9a2ee}
@@ -284,6 +285,7 @@
     .pkb.rest{background:#16351f;border-color:#2a5a36;color:#9be3ad}
     .pkb.plan{background:#2a2413;border-color:#4a3d1c;color:#f3c66b}
     .pkb.last{background:#ff7ba6;border-color:#ff7ba6;color:#2a121a}
+    .pkb.cold{background:#122b3a;border-color:#24506a;color:#8fd0ec}
   }
   @media (min-width:560px){ .pkchips{grid-template-columns:repeat(4,minmax(0,116px));gap:6px} }
   @media (min-width:720px){ .pkgrid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:9px} }
@@ -354,14 +356,14 @@
     <div class="chips pkchips" id="pk-chips" role="group" aria-label="입고 구분">
       <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">51</span></button>
       <button class="chip" type="button" aria-pressed="false" data-f="pre">선입고<span class="n">14</span></button>
-      <button class="chip" type="button" aria-pressed="false" data-f="pick">당일<span class="n">1</span></button>
-      <button class="chip" type="button" aria-pressed="false" data-f="in">입고<span class="n">37</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="pick">당일<span class="n">2</span></button>
+      <button class="chip" type="button" aria-pressed="false" data-f="in">입고<span class="n">36</span></button>
     </div>
 
     <div class="pkzone pre" data-zone="pre">
       <div class="zh"><span class="zt">⚡ 선입고</span><span class="zc">14종</span><span class="pkb pre">12/30(수) 입고</span></div>
       <div class="pkgrid">
-      <div class="pkc"><img class="th" src="thumbs/w1798067640200.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">고창 자포니카 민물장어 (300g + 소스2종 + 초생강)</span><span class="row"><span class="pr">13,900원</span><span class="pkb sold">예약마감</span></span></div></div>
+      <div class="pkc" data-dual="1"><img class="th" src="thumbs/w1798067640200.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">고창 자포니카 민물장어 (300g + 소스2종 + 초생강)</span><span class="row"><span class="pr">13,900원</span><span class="pkb sold">예약마감</span><span class="pkb cold">당일픽업 · 냉장</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1798216951647.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">어묵우동 353g</span><span class="row"><span class="pr">3,900원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1798066747982.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">쿠로미 마이코코 포도맛 340ml</span><span class="row"><span class="pr">990원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
       <div class="pkc"><img class="th" src="thumbs/w1798066747982.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">산리오 마이코코 복숭아맛 340ml</span><span class="row"><span class="pr">990원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
@@ -378,9 +380,10 @@
       </div>
     </div>
     <div class="pkzone pick" data-zone="pick">
-      <div class="zh"><span class="zt">🍕 오늘 당일 픽업</span><span class="zc">1종</span><span class="pkb pre">12/30(수) 수령</span></div>
+      <div class="zh"><span class="zt">🍕 오늘 당일 픽업</span><span class="zc">2종</span><span class="pkb pre">12/30(수) 수령</span></div>
       <div class="pkgrid">
       <div class="pkc"><img class="th" src="thumbs/w1798387911717.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">만능 요리용 돼지고기 3종 세트 600g</span><span class="row"><span class="pr">8,200원</span><span class="pkb rest">현장구매 가능</span></span></div></div>
+      <div class="pkc" data-dual="1"><img class="th" src="thumbs/w1798067640200.jpg" alt="" width="48" height="48" loading="lazy" decoding="async"><div class="cb"><span class="nm">고창 자포니카 민물장어 (300g + 소스2종 + 초생강)</span><span class="row"><span class="pr">13,900원</span><span class="pkb sold">예약마감</span><span class="pkb cold">선입고 · 냉장</span></span></div></div>
       </div>
     </div>
     <div class="pkzone today" data-zone="d30">
@@ -457,9 +460,12 @@
 
   <footer>
     현장판매는 12/29 20:30 건들지마시오 기준입니다.<br>
-    입고·픽업 확인 12/30(수) 12:00</footer>
+    입고·픽업 확인 12/30(수) 12:35</footer>
 </div>
 
+<!-- 2026-12-30 12:35 한란님 지시: 고창 자포니카 민물장어(냉장)는 선입고이자 당일픽업이다.
+     같은 카드(data-dual="1")를 pre·pick 두 구역에 두며, 칩 전체(51)는 고유 상품 수 기준이다.
+     선입고 14 + 당일 2 + 입고 36 = 52(겹침 1종) 이지만 실제 고유 종은 51종이다. -->
 <!-- 2026-12-18 한란님 지시: 현장판매 탭에는 항상 잔여 수량을 표시하되, 오른쪽 배지 대신
      가격 줄에 '3,290원 · 잔여 10개'처럼 담백하게 붙인다(1개만 강조색).
      입고·픽업 탭은 기존대로 잔여 수량 숫자 없이 '예약마감'·'현장구매 가능'만 표시한다.
@@ -588,6 +594,6 @@ applyPk();
 
 render();
 </script>
-<!-- build 2026-12-30T12:00 -->
+<!-- build 2026-12-30T12:35 -->
 </body>
 </html>
