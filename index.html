@@ -82,6 +82,16 @@
   /* 입고·픽업 탭: 1줄 회색 캡션 (기존 보라 안내 박스 대체) */
   .pickcap{margin:7px 0 0;font-size:12px;font-weight:600;line-height:1.4;color:var(--ink2);letter-spacing:-.01em}
 
+  /* ---------- 휴무 안내 배너 (상단 1~2줄) ---------- */
+  .holiday{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 7px;
+    background:var(--accent-soft);border:1.5px solid #ecd27a;border-radius:12px;
+    padding:8px 12px;margin:8px 0 0;font-size:12.5px;line-height:1.4;font-weight:800;
+    color:var(--ink);letter-spacing:-.02em;text-align:center}
+  .holiday b{color:var(--hot);font-weight:900}
+  .holiday .sep{color:var(--muted);font-weight:700}
+  @media (prefers-color-scheme: dark){ .holiday{border-color:#5a4a18} }
+  @media (min-width:720px){ .holiday{font-size:13.5px;padding:10px 14px} }
+
 
   /* ---------- 당일픽업 · 선입고 상단 그룹 ---------- */
   .picksec{border-radius:16px;padding:12px 12px 13px;margin:16px 0 0}
@@ -336,9 +346,14 @@
 <div class="wrap">
   <header>
     <h1>소도몰 부산양정점</h1>
-    <span class="asof">12/31(목) 기준</span>
+    <span class="asof">1/1(금) 기준</span>
   </header>
 
+  <div class="holiday" role="note">
+    <b>🎍 1/1(금)~1/3(일) 신정 휴무</b>
+    <span class="sep">·</span>
+    <span>1/4(월) 정상 영업 · 입고 재개</span>
+  </div>
 
   <div class="tabs" role="tablist" aria-label="상품 구분">
     <button class="tab" id="tab-pickup" role="tab" aria-selected="true" aria-controls="panel-pickup">
@@ -351,7 +366,7 @@
 
   <!-- ============ 입고 · 픽업 ============ -->
   <section id="panel-pickup" role="tabpanel" aria-labelledby="tab-pickup">
-    <div class="pickcap">입고일 포함 3일 픽업 · 12/29분은 오늘 마지막 픽업일</div>
+    <div class="pickcap">1/1(금)~1/3(일) 휴무 · 다음 입고 1/4(월)</div>
 
     <div class="chips pkchips" id="pk-chips" role="group" aria-label="입고 구분">
       <button class="chip" type="button" aria-pressed="true" data-f="all">전체<span class="n">66</span></button>
